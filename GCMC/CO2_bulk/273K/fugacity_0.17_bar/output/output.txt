@@ -1,0 +1,2671 @@
+Compiler and run-time data
+===============================================================================
+RASPA 3.0.21
+
+Random seed: 2972169962
+
+Compiled as a 64-bits application
+Compiler: gcc 15.2.0
+Compile Date = Jan 21 2026, Compile Time = 18:12:00
+
+2026-03-18 19:10:47.399626194
+Simulation started on Wed, Mar 18
+The start time was 19:10:00
+
+Hostname:    lucas-B760M
+OS type:     Linux on x86_64
+OS release:  6.17.0-19-generic
+OS version:  #19~24.04.2-Ubuntu SMP PREEMPT_DYNAMIC Fri Mar  6 23:08:46 UTC 2
+
+
+Mutual consistent basic set of units:
+===============================================================================
+
+Unit of temperature: 1 [K]
+Unit of length:      1e-10 [m]
+Unit of time:        1e-12 [s]
+Unit of mass:        1.6605402e-27 [kg]
+Unit of charge:      1.60217733e-19 [C/particle]
+
+
+Boltzmann constant (internal units):          0.8314464919307585 [-]
+represents conversion from energy (internal units) to temperature (in Kelvin)
+
+Derived units and their conversion factors:
+===============================================================================
+
+Unit of energy:                           1.6605402e-23 [J]
+Unit of energy:                           10.000008872307536 [J.mol⁻¹]
+Unit of velocity:                         100 [m.s⁻¹]
+Unit of force:                            1.6605402e-13 [N]
+Unit of diffusion:                        1e-08 [m².s⁻¹]
+Unit of acceleration:                     1e-08 [m².s⁻¹]
+Unit of torque:                           1.6605402e-23 [N.m]
+Unit of pressure:                         16605402 [Pa]
+Unit of volume:                           1e-30 [m³]
+Unit of density:                          1660.5402 [kg.m⁻³]
+Unit of dynamic viscosity:                1.6605401999999997e-05 [N.s.m⁻²]
+Unit of enthalpy:                         1.6605402e-23 [J]
+Unit of polarizability:                   1.54586573499752e-35 [-]
+Unit of Coulomb potential:                167101.0800066561 [K]
+Unit of dielectric constant:              1.5458657349975197e-05 [s².C².kg⁻¹.m⁻³]
+Unit of dipole moment:                    1.60217733e-29 [C.m]
+Unit of Debye:                            4.803206799099162 [C.m]
+Unit of electric potential:               0.0001036427222447343 [V]
+Unit of electric field:                   1036427.2224473429 [V.m⁻¹]
+Unit of isothermal compressibility:       6.02213665167516e-08 [Pa⁻¹]
+Unit of heat capacity:                    10.000008872307536 [J.mol⁻¹.K⁻¹]
+Unit of volumetric expansion coefficient: 1 [K⁻¹]
+
+
+Internal conversion factors:
+===============================================================================
+
+Energy (internal units) to Kelvin:      1.2027242846927857 [-]
+Kelvin to energy (internal units):      0.831445754215757 [-]
+
+
+System definitions
+===============================================================================
+
+Temperature:          273 [K]
+Beta:                 0.004405579551484489 [-]
+Pressure:             16851.94736842704 [Pa]
+Helium void fraction: 1 [-]
+
+Box:      40.00000   0.00000   0.00000
+           0.00000  40.00000   0.00000
+           0.00000   0.00000  40.00000
+Lengths:  40.00000  40.00000  40.00000
+Angles:   90.00000  90.00000  90.00000
+Triclinic boundary conditions
+Perpendicular widths:   40.00000  40.00000  40.00000
+
+
+
+
+Property measurement settings
+===============================================================================
+
+
+
+
+Pseudo-atoms
+===============================================================================
+
+  0 - C_co2    framework-atom: false
+  1 - O_co2    framework-atom: false
+
+  0 - C_co2    mass: 12.00000, charge:  0.70000
+  1 - O_co2    mass: 15.99900, charge: -0.35000
+
+  0 - C_co2    polarizability:  0.00000
+  1 - O_co2    polarizability:  0.00000
+
+  0 - A. Garcia-Sanchez et al., J. Phys. Chem. C 2009, 113, 8814-8820
+  1 - A. Garcia-Sanchez et al., J. Phys. Chem. C 2009, 113, 8814-8820
+
+Force field status
+===============================================================================
+
+Cutoff Framework-Molecule VDW:  14.00000 [Å]
+Cutoff Molecule-Molecule VDW:   14.00000 [Å]
+Cutoff Coulomb:                 auto
+Overlap-criteria VDW:           1.000000e+06 [K]
+
+C_co2    - C_co2    Lennard-Jones p₀/kʙ:  27.00000 [K], p₁:  2.80000 [Å]
+                                  shift:   0.00000 [K], tailcorrections: true
+C_co2    - O_co2    Lennard-Jones p₀/kʙ:  46.18441 [K], p₁:  2.92500 [Å]
+                                  shift:   0.00000 [K], tailcorrections: true
+O_co2    - O_co2    Lennard-Jones p₀/kʙ:  79.00000 [K], p₁:  3.05000 [Å]
+                                  shift:   0.00000 [K], tailcorrections: true
+
+Ewald precision: 1e-06
+Ewald alpha: 0.15515387840337186
+Ewald k-vectors: 7 7 7
+
+
+Component definitions
+===============================================================================
+
+Component 0 [CO2]
+
+    Type: Adsorbate
+
+    Critical temperature:  304.1282 [K]
+    Critical pressure:     7377300 [Pa]
+    Acentric factor:       0.22394 [-]
+
+    Mol-fraction:                 1 [-]
+    Swappable:                   true
+
+    Mass:                         43.998000000000005 [-]
+    Fugacity:                     16851.94736842704 [Pa]
+    Fugacity coefficient:         1 [-]
+    Bulk fluid density:           0.3270440874529285 [-]
+    Compressibility:              0.9988028551285385 [-]
+    Excess molecules:             0.28648661239781736 [-]
+
+    Number Of Atoms:              3
+    CBMC starting bead:           0
+      0: O_co2  position  0.00000 -0.00000  1.16000, charge -0.35000
+      1: C_co2  position  0.00000 -0.00000  0.00000, charge  0.70000
+      2: O_co2  position  0.00000 -0.00000 -1.16000, charge -0.35000
+    Diagonalized inertia-vector:      43.05650880 43.05650880 0.00000000
+    Translational degrees of freedom: 3
+    Rotational degrees of freedom:    2
+    Shape of the molecule is: 'Linear'
+    Net-charge:        0.00000000 [e]
+
+    Move probabilities:
+    Hybrid MC:                     0.000000 [-]
+    Parallel tempering:            0.000000 [-]
+    Widom (CB/CFCMC):              0.000000 [-]
+    Widom (CFCMC):                 0.000000 [-]
+    Widom:                         0.000000 [-]
+    Gibbs swap (CFCMC):            0.000000 [-]
+    Gibbs swap (CBMC):             0.000000 [-]
+    Translation:                   0.200000 [-]
+    Random translation:            0.000000 [-]
+    Rotation:                      0.200000 [-]
+    Random rotation:               0.000000 [-]
+    Volume change:                 0.000000 [-]
+    Reinsertion (CBMC):            0.200000 [-]
+    Partial reinsertion (CBMC):    0.000000 [-]
+    Identity change (CBMC):        0.000000 [-]
+    Swap:                          0.000000 [-]
+    Swap (CBMC):                   0.400000 [-]
+    Swap (CFCMC):                  0.000000 [-]
+    Swap (CB/CFCMC):               0.000000 [-]
+    Gibbs volume:                  0.000000 [-]
+
+    number of blocking-pockets: 0
+
+    molecule is modelled as 'rigid'
+
+
+
+
+
+Number of pseudo-atoms
+===============================================================================
+
+Component   0 (CO2)
+-------------------------------------------------------------------------------
+    index   0 (C_co2): 0 atoms
+    index   1 (O_co2): 0 atoms
+
+Total number of pseudo-atoms:
+-------------------------------------------------------------------------------
+    index   0 (C_co2): 0 atoms
+    index   1 (O_co2): 0 atoms
+
+
+
+
+Energy status Recomputed from scratch
+===============================================================================
+
+Total potential energy/kʙ        0.000000e+00 [K]
+    external field VDW/kʙ        0.000000e+00 [K]
+    external field Real/kʙ       0.000000e+00 [K]
+    framework-molecule VDW/kʙ    0.000000e+00 [K]
+    framework-molecule Real/kʙ   0.000000e+00 [K]
+    molecule-molecule VDW/kʙ     0.000000e+00 [K]
+    molecule-molecule Real/kʙ    0.000000e+00 [K]
+    Van der Waals (Tail)/kʙ      0.000000e+00 [K]
+    Ewald Fourier/kʙ             0.000000e+00 [K]
+    Ewald self/kʙ                0.000000e+00 [K]
+    Ewald exclusion/kʙ           0.000000e+00 [K]
+    bond/kʙ                      0.000000e+00 [K]
+    Urey-Bradley/kʙ              0.000000e+00 [K]
+    bend/kʙ                      0.000000e+00 [K]
+    inversion bend/kʙ            0.000000e+00 [K]
+    out-of-plane bend/kʙ         0.000000e+00 [K]
+    torsion/kʙ                   0.000000e+00 [K]
+    improper torsion/kʙ          0.000000e+00 [K]
+    bond-bond/kʙ                 0.000000e+00 [K]
+    bond-bend/kʙ                 0.000000e+00 [K]
+    bond-torsion/kʙ              0.000000e+00 [K]
+    bend-bend/kʙ                 0.000000e+00 [K]
+    bend-torsion/kʙ              0.000000e+00 [K]
+    intra VDW/kʙ                 0.000000e+00 [K]
+    intra Coulombic/kʙ           0.000000e+00 [K]
+    polarization/kʙ              0.000000e+00 [K]
+    dU/dlambda VDW/kʙ            0.000000e+00 [K]
+    dU/dlambda Real/kʙ           0.000000e+00 [K]
+    dU/dlambda Ewald/kʙ          0.000000e+00 [K]
+
+
+
+
+
+Initialization: Current cycle: 0 out of 10000
+===============================================================================
+
+Box:      40.00000   0.00000   0.00000
+           0.00000  40.00000   0.00000
+           0.00000   0.00000  40.00000
+Lengths:  40.00000  40.00000  40.00000
+Angles:   90.00000  90.00000  90.00000
+Triclinic boundary conditions
+Perpendicular widths:   40.00000  40.00000  40.00000
+
+
+Net charge:   0.00000000
+Cutoff Coulomb:  20.00000 [Å]
+Ewald alpha: 0.15515387840337186
+Ewald k-vectors: 7 7 7
+
+
+component   0 (CO2) lambda:  0 occupancy:  1 (1.000000)
+    net charge:   0.00000000 [e]
+
+Amount of molecules per component:
+-------------------------------------------------------------------------------
+Component 0 (CO2)
+    molecules:         1.000000e+00 molecules
+    number density:    1.562500e-05 molec/A^3
+    density:           1.141568e+00 kg/m^3
+
+Total potential energy/kʙ       -2.202960e-02 [K]
+-------------------------------------------------------------------------------
+    external field VDW/kʙ        0.000000e+00 [K]
+    external field Real/kʙ       0.000000e+00 [K]
+    framework-molecule VDW/kʙ    0.000000e+00 [K]
+    framework-molecule Real/kʙ   0.000000e+00 [K]
+    molecule-molecule VDW/kʙ     0.000000e+00 [K]
+    molecule-molecule Real/kʙ    0.000000e+00 [K]
+    Van der Waals (Tail)/kʙ     -1.827416e-02 [K]
+    Ewald Fourier/kʙ             4.339035e+00 [K]
+    Ewald self/kʙ               -1.075113e+04 [K]
+    Ewald exclusion/kʙ           1.074679e+04 [K]
+    polarization/kʙ              0.000000e+00 [K]
+    dU/dlambda VDW/kʙ            0.000000e+00 [K]
+    dU/dlambda Real/kʙ           0.000000e+00 [K]
+    dU/dlambda Ewald/kʙ          0.000000e+00 [K]
+
+
+Initialization: Current cycle: 1000 out of 10000
+===============================================================================
+
+Box:      40.00000   0.00000   0.00000
+           0.00000  40.00000   0.00000
+           0.00000   0.00000  40.00000
+Lengths:  40.00000  40.00000  40.00000
+Angles:   90.00000  90.00000  90.00000
+Triclinic boundary conditions
+Perpendicular widths:   40.00000  40.00000  40.00000
+
+
+Net charge:   0.00000000
+Cutoff Coulomb:  20.00000 [Å]
+Ewald alpha: 0.15515387840337186
+Ewald k-vectors: 7 7 7
+
+
+component   0 (CO2) lambda:  0 occupancy:  1 (1.000000)
+    net charge:   0.00000000 [e]
+
+Amount of molecules per component:
+-------------------------------------------------------------------------------
+Component 0 (CO2)
+    molecules:         0.000000e+00 molecules
+    number density:    0.000000e+00 molec/A^3
+    density:           0.000000e+00 kg/m^3
+
+Total potential energy/kʙ       -6.338255e-10 [K]
+-------------------------------------------------------------------------------
+    external field VDW/kʙ        0.000000e+00 [K]
+    external field Real/kʙ       0.000000e+00 [K]
+    framework-molecule VDW/kʙ    0.000000e+00 [K]
+    framework-molecule Real/kʙ   0.000000e+00 [K]
+    molecule-molecule VDW/kʙ     6.676461e-17 [K]
+    molecule-molecule Real/kʙ    5.135576e-13 [K]
+    Van der Waals (Tail)/kʙ     -3.338230e-17 [K]
+    Ewald Fourier/kʙ             1.062893e-13 [K]
+    Ewald self/kʙ               -4.375485e-12 [K]
+    Ewald exclusion/kʙ          -6.300699e-10 [K]
+    polarization/kʙ              0.000000e+00 [K]
+    dU/dlambda VDW/kʙ            0.000000e+00 [K]
+    dU/dlambda Real/kʙ           0.000000e+00 [K]
+    dU/dlambda Ewald/kʙ          0.000000e+00 [K]
+
+
+Initialization: Current cycle: 2000 out of 10000
+===============================================================================
+
+Box:      40.00000   0.00000   0.00000
+           0.00000  40.00000   0.00000
+           0.00000   0.00000  40.00000
+Lengths:  40.00000  40.00000  40.00000
+Angles:   90.00000  90.00000  90.00000
+Triclinic boundary conditions
+Perpendicular widths:   40.00000  40.00000  40.00000
+
+
+Net charge:   0.00000000
+Cutoff Coulomb:  20.00000 [Å]
+Ewald alpha: 0.15515387840337186
+Ewald k-vectors: 7 7 7
+
+
+component   0 (CO2) lambda:  0 occupancy:  1 (1.000000)
+    net charge:   0.00000000 [e]
+
+Amount of molecules per component:
+-------------------------------------------------------------------------------
+Component 0 (CO2)
+    molecules:         1.000000e+00 molecules
+    number density:    1.562500e-05 molec/A^3
+    density:           1.141568e+00 kg/m^3
+
+Total potential energy/kʙ       -7.240809e-03 [K]
+-------------------------------------------------------------------------------
+    external field VDW/kʙ        0.000000e+00 [K]
+    external field Real/kʙ       0.000000e+00 [K]
+    framework-molecule VDW/kʙ    0.000000e+00 [K]
+    framework-molecule Real/kʙ   0.000000e+00 [K]
+    molecule-molecule VDW/kʙ    -2.136468e-15 [K]
+    molecule-molecule Real/kʙ    4.424825e-13 [K]
+    Van der Waals (Tail)/kʙ     -1.827416e-02 [K]
+    Ewald Fourier/kʙ             4.353823e+00 [K]
+    Ewald self/kʙ               -1.075113e+04 [K]
+    Ewald exclusion/kʙ           1.074679e+04 [K]
+    polarization/kʙ              0.000000e+00 [K]
+    dU/dlambda VDW/kʙ            0.000000e+00 [K]
+    dU/dlambda Real/kʙ           0.000000e+00 [K]
+    dU/dlambda Ewald/kʙ          0.000000e+00 [K]
+
+
+Initialization: Current cycle: 3000 out of 10000
+===============================================================================
+
+Box:      40.00000   0.00000   0.00000
+           0.00000  40.00000   0.00000
+           0.00000   0.00000  40.00000
+Lengths:  40.00000  40.00000  40.00000
+Angles:   90.00000  90.00000  90.00000
+Triclinic boundary conditions
+Perpendicular widths:   40.00000  40.00000  40.00000
+
+
+Net charge:   0.00000000
+Cutoff Coulomb:  20.00000 [Å]
+Ewald alpha: 0.15515387840337186
+Ewald k-vectors: 7 7 7
+
+
+component   0 (CO2) lambda:  0 occupancy:  1 (1.000000)
+    net charge:   0.00000000 [e]
+
+Amount of molecules per component:
+-------------------------------------------------------------------------------
+Component 0 (CO2)
+    molecules:         0.000000e+00 molecules
+    number density:    0.000000e+00 molec/A^3
+    density:           0.000000e+00 kg/m^3
+
+Total potential energy/kʙ       -1.767701e-09 [K]
+-------------------------------------------------------------------------------
+    external field VDW/kʙ        0.000000e+00 [K]
+    external field Real/kʙ       0.000000e+00 [K]
+    framework-molecule VDW/kʙ    0.000000e+00 [K]
+    framework-molecule Real/kʙ   0.000000e+00 [K]
+    molecule-molecule VDW/kʙ     1.869409e-15 [K]
+    molecule-molecule Real/kʙ   -6.996931e-14 [K]
+    Van der Waals (Tail)/kʙ     -3.338230e-17 [K]
+    Ewald Fourier/kʙ             6.302579e-14 [K]
+    Ewald self/kʙ               -4.375485e-12 [K]
+    Ewald exclusion/kʙ          -1.763321e-09 [K]
+    polarization/kʙ              0.000000e+00 [K]
+    dU/dlambda VDW/kʙ            0.000000e+00 [K]
+    dU/dlambda Real/kʙ           0.000000e+00 [K]
+    dU/dlambda Ewald/kʙ          0.000000e+00 [K]
+
+
+Initialization: Current cycle: 4000 out of 10000
+===============================================================================
+
+Box:      40.00000   0.00000   0.00000
+           0.00000  40.00000   0.00000
+           0.00000   0.00000  40.00000
+Lengths:  40.00000  40.00000  40.00000
+Angles:   90.00000  90.00000  90.00000
+Triclinic boundary conditions
+Perpendicular widths:   40.00000  40.00000  40.00000
+
+
+Net charge:   0.00000000
+Cutoff Coulomb:  20.00000 [Å]
+Ewald alpha: 0.15515387840337186
+Ewald k-vectors: 7 7 7
+
+
+component   0 (CO2) lambda:  0 occupancy:  1 (1.000000)
+    net charge:   0.00000000 [e]
+
+Amount of molecules per component:
+-------------------------------------------------------------------------------
+Component 0 (CO2)
+    molecules:         0.000000e+00 molecules
+    number density:    0.000000e+00 molec/A^3
+    density:           0.000000e+00 kg/m^3
+
+Total potential energy/kʙ       -2.303980e-09 [K]
+-------------------------------------------------------------------------------
+    external field VDW/kʙ        0.000000e+00 [K]
+    external field Real/kʙ       0.000000e+00 [K]
+    framework-molecule VDW/kʙ    0.000000e+00 [K]
+    framework-molecule Real/kʙ   0.000000e+00 [K]
+    molecule-molecule VDW/kʙ     6.850049e-14 [K]
+    molecule-molecule Real/kʙ    1.829876e-12 [K]
+    Van der Waals (Tail)/kʙ     -3.338230e-17 [K]
+    Ewald Fourier/kʙ             2.136468e-15 [K]
+    Ewald self/kʙ               -4.375485e-12 [K]
+    Ewald exclusion/kʙ          -2.301505e-09 [K]
+    polarization/kʙ              0.000000e+00 [K]
+    dU/dlambda VDW/kʙ            0.000000e+00 [K]
+    dU/dlambda Real/kʙ           0.000000e+00 [K]
+    dU/dlambda Ewald/kʙ          0.000000e+00 [K]
+
+
+Initialization: Current cycle: 5000 out of 10000
+===============================================================================
+
+Box:      40.00000   0.00000   0.00000
+           0.00000  40.00000   0.00000
+           0.00000   0.00000  40.00000
+Lengths:  40.00000  40.00000  40.00000
+Angles:   90.00000  90.00000  90.00000
+Triclinic boundary conditions
+Perpendicular widths:   40.00000  40.00000  40.00000
+
+
+Net charge:   0.00000000
+Cutoff Coulomb:  20.00000 [Å]
+Ewald alpha: 0.15515387840337186
+Ewald k-vectors: 7 7 7
+
+
+component   0 (CO2) lambda:  0 occupancy:  1 (1.000000)
+    net charge:   0.00000000 [e]
+
+Amount of molecules per component:
+-------------------------------------------------------------------------------
+Component 0 (CO2)
+    molecules:         0.000000e+00 molecules
+    number density:    0.000000e+00 molec/A^3
+    density:           0.000000e+00 kg/m^3
+
+Total potential energy/kʙ       -2.733361e-09 [K]
+-------------------------------------------------------------------------------
+    external field VDW/kʙ        0.000000e+00 [K]
+    external field Real/kʙ       0.000000e+00 [K]
+    framework-molecule VDW/kʙ    0.000000e+00 [K]
+    framework-molecule Real/kʙ   0.000000e+00 [K]
+    molecule-molecule VDW/kʙ     6.836696e-14 [K]
+    molecule-molecule Real/kʙ    9.998668e-13 [K]
+    Van der Waals (Tail)/kʙ     -3.338230e-17 [K]
+    Ewald Fourier/kʙ             2.494326e-13 [K]
+    Ewald self/kʙ               -4.375485e-12 [K]
+    Ewald exclusion/kʙ          -2.730303e-09 [K]
+    polarization/kʙ              0.000000e+00 [K]
+    dU/dlambda VDW/kʙ            0.000000e+00 [K]
+    dU/dlambda Real/kʙ           0.000000e+00 [K]
+    dU/dlambda Ewald/kʙ          0.000000e+00 [K]
+
+
+Initialization: Current cycle: 6000 out of 10000
+===============================================================================
+
+Box:      40.00000   0.00000   0.00000
+           0.00000  40.00000   0.00000
+           0.00000   0.00000  40.00000
+Lengths:  40.00000  40.00000  40.00000
+Angles:   90.00000  90.00000  90.00000
+Triclinic boundary conditions
+Perpendicular widths:   40.00000  40.00000  40.00000
+
+
+Net charge:   0.00000000
+Cutoff Coulomb:  20.00000 [Å]
+Ewald alpha: 0.15515387840337186
+Ewald k-vectors: 7 7 7
+
+
+component   0 (CO2) lambda:  0 occupancy:  1 (1.000000)
+    net charge:   0.00000000 [e]
+
+Amount of molecules per component:
+-------------------------------------------------------------------------------
+Component 0 (CO2)
+    molecules:         0.000000e+00 molecules
+    number density:    0.000000e+00 molec/A^3
+    density:           0.000000e+00 kg/m^3
+
+Total potential energy/kʙ       -3.306493e-09 [K]
+-------------------------------------------------------------------------------
+    external field VDW/kʙ        0.000000e+00 [K]
+    external field Real/kʙ       0.000000e+00 [K]
+    framework-molecule VDW/kʙ    0.000000e+00 [K]
+    framework-molecule Real/kʙ   0.000000e+00 [K]
+    molecule-molecule VDW/kʙ     1.380692e-13 [K]
+    molecule-molecule Real/kʙ    1.220390e-12 [K]
+    Van der Waals (Tail)/kʙ     -3.338230e-17 [K]
+    Ewald Fourier/kʙ             1.548939e-14 [K]
+    Ewald self/kʙ               -4.375485e-12 [K]
+    Ewald exclusion/kʙ          -3.303492e-09 [K]
+    polarization/kʙ              0.000000e+00 [K]
+    dU/dlambda VDW/kʙ            0.000000e+00 [K]
+    dU/dlambda Real/kʙ           0.000000e+00 [K]
+    dU/dlambda Ewald/kʙ          0.000000e+00 [K]
+
+
+Initialization: Current cycle: 7000 out of 10000
+===============================================================================
+
+Box:      40.00000   0.00000   0.00000
+           0.00000  40.00000   0.00000
+           0.00000   0.00000  40.00000
+Lengths:  40.00000  40.00000  40.00000
+Angles:   90.00000  90.00000  90.00000
+Triclinic boundary conditions
+Perpendicular widths:   40.00000  40.00000  40.00000
+
+
+Net charge:   0.00000000
+Cutoff Coulomb:  20.00000 [Å]
+Ewald alpha: 0.15515387840337186
+Ewald k-vectors: 7 7 7
+
+
+component   0 (CO2) lambda:  0 occupancy:  1 (1.000000)
+    net charge:   0.00000000 [e]
+
+Amount of molecules per component:
+-------------------------------------------------------------------------------
+Component 0 (CO2)
+    molecules:         0.000000e+00 molecules
+    number density:    0.000000e+00 molec/A^3
+    density:           0.000000e+00 kg/m^3
+
+Total potential energy/kʙ       -3.857865e-09 [K]
+-------------------------------------------------------------------------------
+    external field VDW/kʙ        0.000000e+00 [K]
+    external field Real/kʙ       0.000000e+00 [K]
+    framework-molecule VDW/kʙ    0.000000e+00 [K]
+    framework-molecule Real/kʙ   0.000000e+00 [K]
+    molecule-molecule VDW/kʙ     1.815330e-13 [K]
+    molecule-molecule Real/kʙ    1.168109e-12 [K]
+    Van der Waals (Tail)/kʙ     -3.338230e-17 [K]
+    Ewald Fourier/kʙ            -3.685406e-14 [K]
+    Ewald self/kʙ               -4.375485e-12 [K]
+    Ewald exclusion/kʙ          -3.854803e-09 [K]
+    polarization/kʙ              0.000000e+00 [K]
+    dU/dlambda VDW/kʙ            0.000000e+00 [K]
+    dU/dlambda Real/kʙ           0.000000e+00 [K]
+    dU/dlambda Ewald/kʙ          0.000000e+00 [K]
+
+
+Initialization: Current cycle: 8000 out of 10000
+===============================================================================
+
+Box:      40.00000   0.00000   0.00000
+           0.00000  40.00000   0.00000
+           0.00000   0.00000  40.00000
+Lengths:  40.00000  40.00000  40.00000
+Angles:   90.00000  90.00000  90.00000
+Triclinic boundary conditions
+Perpendicular widths:   40.00000  40.00000  40.00000
+
+
+Net charge:   0.00000000
+Cutoff Coulomb:  20.00000 [Å]
+Ewald alpha: 0.15515387840337186
+Ewald k-vectors: 7 7 7
+
+
+component   0 (CO2) lambda:  0 occupancy:  1 (1.000000)
+    net charge:   0.00000000 [e]
+
+Amount of molecules per component:
+-------------------------------------------------------------------------------
+Component 0 (CO2)
+    molecules:         0.000000e+00 molecules
+    number density:    0.000000e+00 molec/A^3
+    density:           0.000000e+00 kg/m^3
+
+Total potential energy/kʙ       -4.398453e-09 [K]
+-------------------------------------------------------------------------------
+    external field VDW/kʙ        0.000000e+00 [K]
+    external field Real/kʙ       0.000000e+00 [K]
+    framework-molecule VDW/kʙ    0.000000e+00 [K]
+    framework-molecule Real/kʙ   0.000000e+00 [K]
+    molecule-molecule VDW/kʙ     2.053679e-13 [K]
+    molecule-molecule Real/kʙ    7.164176e-13 [K]
+    Van der Waals (Tail)/kʙ     -3.338230e-17 [K]
+    Ewald Fourier/kʙ             1.762586e-13 [K]
+    Ewald self/kʙ               -4.375485e-12 [K]
+    Ewald exclusion/kʙ          -4.395175e-09 [K]
+    polarization/kʙ              0.000000e+00 [K]
+    dU/dlambda VDW/kʙ            0.000000e+00 [K]
+    dU/dlambda Real/kʙ           0.000000e+00 [K]
+    dU/dlambda Ewald/kʙ          0.000000e+00 [K]
+
+
+Initialization: Current cycle: 9000 out of 10000
+===============================================================================
+
+Box:      40.00000   0.00000   0.00000
+           0.00000  40.00000   0.00000
+           0.00000   0.00000  40.00000
+Lengths:  40.00000  40.00000  40.00000
+Angles:   90.00000  90.00000  90.00000
+Triclinic boundary conditions
+Perpendicular widths:   40.00000  40.00000  40.00000
+
+
+Net charge:   0.00000000
+Cutoff Coulomb:  20.00000 [Å]
+Ewald alpha: 0.15515387840337186
+Ewald k-vectors: 7 7 7
+
+
+component   0 (CO2) lambda:  0 occupancy:  1 (1.000000)
+    net charge:   0.00000000 [e]
+
+Amount of molecules per component:
+-------------------------------------------------------------------------------
+Component 0 (CO2)
+    molecules:         0.000000e+00 molecules
+    number density:    0.000000e+00 molec/A^3
+    density:           0.000000e+00 kg/m^3
+
+Total potential energy/kʙ       -4.971837e-09 [K]
+-------------------------------------------------------------------------------
+    external field VDW/kʙ        0.000000e+00 [K]
+    external field Real/kʙ       0.000000e+00 [K]
+    framework-molecule VDW/kʙ    0.000000e+00 [K]
+    framework-molecule Real/kʙ   0.000000e+00 [K]
+    molecule-molecule VDW/kʙ     2.398185e-13 [K]
+    molecule-molecule Real/kʙ    5.544133e-13 [K]
+    Van der Waals (Tail)/kʙ     -3.338230e-17 [K]
+    Ewald Fourier/kʙ             1.084257e-13 [K]
+    Ewald self/kʙ               -4.375485e-12 [K]
+    Ewald exclusion/kʙ          -4.968364e-09 [K]
+    polarization/kʙ              0.000000e+00 [K]
+    dU/dlambda VDW/kʙ            0.000000e+00 [K]
+    dU/dlambda Real/kʙ           0.000000e+00 [K]
+    dU/dlambda Ewald/kʙ          0.000000e+00 [K]
+
+
+Current cycle: 0 out of 30000
+===============================================================================
+
+Box:      40.00000   0.00000   0.00000  Average:  40.00000   0.00000   0.00000
+           0.00000  40.00000   0.00000             0.00000  40.00000   0.00000
+           0.00000   0.00000  40.00000             0.00000   0.00000  40.00000
+Lengths:  40.00000  40.00000  40.00000  Average:  40.00000  40.00000  40.00000
+Angles:   90.00000  90.00000  90.00000  Average:  90.00000  90.00000  90.00000
+Triclinic boundary conditions
+
+Net charge:   0.00000000
+Cutoff Coulomb:  20.00000 [Å]
+Ewald alpha: 0.15515387840337186
+Ewald k-vectors: 7 7 7
+
+
+component 0 (CO2) lambda:  0 occupancy:  1 (1.000000)
+    net charge:   0.00000000 [e]
+
+Amount of molecules per component:
+-------------------------------------------------------------------------------
+Component 0 (CO2)
+    molecules:      1.000000e+00 molecules  (1.000000e+00 +/- 0.000000e+00)
+    number density: 1.562500e-05 molec./A^3 (1.562500e-05 +/- 0.000000e+00)
+    density:        1.141568e+00 kg/m^3     (1.141568e+00 +/- 0.000000e+00)
+
+Average pressure tensor: 
+-------------------------------------------------------------------------------
+ 5.8893e-01  0.0000e+00  0.0000e+00 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+ 0.0000e+00  5.8893e-01  0.0000e+00 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+ 0.0000e+00  0.0000e+00  5.8893e-01 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+Ideal-gas pressure:   5.889337e-01 +/ 0.000000e+00 [bar]
+Excess pressure:      0.000000e+00 +/ 0.000000e+00 [bar]
+Pressure:             5.889337e-01 +/ 0.000000e+00 [bar]
+
+Total potential energy/kʙ  -2.130416e-02 (-2.130416e-02 +/- 0.000000e+00) [K]
+-------------------------------------------------------------------------------
+ExternalField-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Framework-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Molecule-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ-1.827416e-02 (-1.827416e-02 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ   -3.030001e-03 (-3.030001e-03 +/- 0.000000e+00) [K]
+    Molecule Intra/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Polarization energy/kʙ      0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+
+Current cycle: 1000 out of 30000
+===============================================================================
+
+Box:      40.00000   0.00000   0.00000  Average:  40.00000   0.00000   0.00000
+           0.00000  40.00000   0.00000             0.00000  40.00000   0.00000
+           0.00000   0.00000  40.00000             0.00000   0.00000  40.00000
+Lengths:  40.00000  40.00000  40.00000  Average:  40.00000  40.00000  40.00000
+Angles:   90.00000  90.00000  90.00000  Average:  90.00000  90.00000  90.00000
+Triclinic boundary conditions
+
+Net charge:   0.00000000
+Cutoff Coulomb:  20.00000 [Å]
+Ewald alpha: 0.15515387840337186
+Ewald k-vectors: 7 7 7
+
+
+component 0 (CO2) lambda:  0 occupancy:  1 (1.000000)
+    net charge:   0.00000000 [e]
+
+Amount of molecules per component:
+-------------------------------------------------------------------------------
+Component 0 (CO2)
+    molecules:      0.000000e+00 molecules  (2.587413e-01 +/- 0.000000e+00)
+    number density: 0.000000e+00 molec./A^3 (4.042832e-06 +/- 0.000000e+00)
+    density:        0.000000e+00 kg/m^3     (2.953709e-01 +/- 0.000000e+00)
+
+Average pressure tensor: 
+-------------------------------------------------------------------------------
+ 1.5237e-01 -9.5598e-08 -2.6027e-08 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+-9.5598e-08  1.5237e-01 -2.0844e-07 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+-2.6027e-08 -2.0844e-07  1.5237e-01 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+Ideal-gas pressure:   1.523814e-01 +/ 0.000000e+00 [bar]
+Excess pressure:     -9.685516e-06 +/ 0.000000e+00 [bar]
+Pressure:             1.523717e-01 +/ 0.000000e+00 [bar]
+
+Total potential energy/kʙ   0.000000e+00 (-2.561335e-03 +/- 0.000000e+00) [K]
+-------------------------------------------------------------------------------
+ExternalField-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Framework-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Molecule-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 (-2.533052e-03 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 (-2.828284e-05 +/- 0.000000e+00) [K]
+    Molecule Intra/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Polarization energy/kʙ      0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+
+Current cycle: 2000 out of 30000
+===============================================================================
+
+Box:      40.00000   0.00000   0.00000  Average:  40.00000   0.00000   0.00000
+           0.00000  40.00000   0.00000             0.00000  40.00000   0.00000
+           0.00000   0.00000  40.00000             0.00000   0.00000  40.00000
+Lengths:  40.00000  40.00000  40.00000  Average:  40.00000  40.00000  40.00000
+Angles:   90.00000  90.00000  90.00000  Average:  90.00000  90.00000  90.00000
+Triclinic boundary conditions
+
+Net charge:   0.00000000
+Cutoff Coulomb:  20.00000 [Å]
+Ewald alpha: 0.15515387840337186
+Ewald k-vectors: 7 7 7
+
+
+component 0 (CO2) lambda:  0 occupancy:  1 (1.000000)
+    net charge:   0.00000000 [e]
+
+Amount of molecules per component:
+-------------------------------------------------------------------------------
+Component 0 (CO2)
+    molecules:      0.000000e+00 molecules  (2.688656e-01 +/- 0.000000e+00)
+    number density: 0.000000e+00 molec./A^3 (4.201024e-06 +/- 0.000000e+00)
+    density:        0.000000e+00 kg/m^3     (3.069285e-01 +/- 0.000000e+00)
+
+Average pressure tensor: 
+-------------------------------------------------------------------------------
+ 1.5776e-01 -2.8701e-05  2.5580e-05 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+-2.8701e-05  1.5836e-01  9.2321e-05 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+ 2.5580e-05  9.2321e-05  1.5842e-01 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+Ideal-gas pressure:   1.583440e-01 +/ 0.000000e+00 [bar]
+Excess pressure:     -1.644570e-04 +/ 0.000000e+00 [bar]
+Pressure:             1.581795e-01 +/ 0.000000e+00 [bar]
+
+Total potential energy/kʙ   0.000000e+00 (-3.459627e-02 +/- 0.000000e+00) [K]
+-------------------------------------------------------------------------------
+ExternalField-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Framework-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Molecule-molecule
+    Van der Waals/kʙ        0.000000e+00 (-4.429410e-02 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 (-4.363980e-03 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 ( 1.127738e-02 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 ( 2.784430e-03 +/- 0.000000e+00) [K]
+    Molecule Intra/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Polarization energy/kʙ      0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+
+Current cycle: 3000 out of 30000
+===============================================================================
+
+Box:      40.00000   0.00000   0.00000  Average:  40.00000   0.00000   0.00000
+           0.00000  40.00000   0.00000             0.00000  40.00000   0.00000
+           0.00000   0.00000  40.00000             0.00000   0.00000  40.00000
+Lengths:  40.00000  40.00000  40.00000  Average:  40.00000  40.00000  40.00000
+Angles:   90.00000  90.00000  90.00000  Average:  90.00000  90.00000  90.00000
+Triclinic boundary conditions
+
+Net charge:   0.00000000
+Cutoff Coulomb:  20.00000 [Å]
+Ewald alpha: 0.15515387840337186
+Ewald k-vectors: 7 7 7
+
+
+component 0 (CO2) lambda:  0 occupancy:  1 (1.000000)
+    net charge:   0.00000000 [e]
+
+Amount of molecules per component:
+-------------------------------------------------------------------------------
+Component 0 (CO2)
+    molecules:      0.000000e+00 molecules  (2.885705e-01 +/- 0.000000e+00)
+    number density: 0.000000e+00 molec./A^3 (4.508914e-06 +/- 0.000000e+00)
+    density:        0.000000e+00 kg/m^3     (3.294230e-01 +/- 0.000000e+00)
+
+Average pressure tensor: 
+-------------------------------------------------------------------------------
+ 1.6954e-01 -1.7664e-05 -2.1390e-05 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+-1.7664e-05  1.7003e-01  9.4735e-05 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+-2.1390e-05  9.4735e-05  1.6983e-01 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+Ideal-gas pressure:   1.699489e-01 +/ 0.000000e+00 [bar]
+Excess pressure:     -1.478890e-04 +/ 0.000000e+00 [bar]
+Pressure:             1.698010e-01 +/ 0.000000e+00 [bar]
+
+Total potential energy/kʙ   0.000000e+00 (-2.908743e-02 +/- 0.000000e+00) [K]
+-------------------------------------------------------------------------------
+ExternalField-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Framework-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Molecule-molecule
+    Van der Waals/kʙ        0.000000e+00 (-4.146078e-02 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 (-5.403324e-03 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 ( 2.479088e-02 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 (-7.014199e-03 +/- 0.000000e+00) [K]
+    Molecule Intra/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Polarization energy/kʙ      0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+
+Current cycle: 4000 out of 30000
+===============================================================================
+
+Box:      40.00000   0.00000   0.00000  Average:  40.00000   0.00000   0.00000
+           0.00000  40.00000   0.00000             0.00000  40.00000   0.00000
+           0.00000   0.00000  40.00000             0.00000   0.00000  40.00000
+Lengths:  40.00000  40.00000  40.00000  Average:  40.00000  40.00000  40.00000
+Angles:   90.00000  90.00000  90.00000  Average:  90.00000  90.00000  90.00000
+Triclinic boundary conditions
+
+Net charge:   0.00000000
+Cutoff Coulomb:  20.00000 [Å]
+Ewald alpha: 0.15515387840337186
+Ewald k-vectors: 7 7 7
+
+
+component 0 (CO2) lambda:  0 occupancy:  1 (1.000000)
+    net charge:   0.00000000 [e]
+
+Amount of molecules per component:
+-------------------------------------------------------------------------------
+Component 0 (CO2)
+    molecules:      0.000000e+00 molecules  (2.881780e-01 +/- 0.000000e+00)
+    number density: 0.000000e+00 molec./A^3 (4.502781e-06 +/- 0.000000e+00)
+    density:        0.000000e+00 kg/m^3     (3.289749e-01 +/- 0.000000e+00)
+
+Average pressure tensor: 
+-------------------------------------------------------------------------------
+ 1.6941e-01 -1.3159e-05 -1.5197e-05 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+-1.3159e-05  1.6978e-01  7.0429e-05 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+-1.5197e-05  7.0429e-05  1.6962e-01 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+Ideal-gas pressure:   1.697177e-01 +/ 0.000000e+00 [bar]
+Excess pressure:     -1.159021e-04 +/ 0.000000e+00 [bar]
+Pressure:             1.696018e-01 +/ 0.000000e+00 [bar]
+
+Total potential energy/kʙ   0.000000e+00 (-2.312231e-02 +/- 0.000000e+00) [K]
+-------------------------------------------------------------------------------
+ExternalField-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Framework-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Molecule-molecule
+    Van der Waals/kʙ        0.000000e+00 (-3.112144e-02 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 (-5.514149e-03 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 ( 1.860862e-02 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 (-5.095339e-03 +/- 0.000000e+00) [K]
+    Molecule Intra/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Polarization energy/kʙ      0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+
+Current cycle: 5000 out of 30000
+===============================================================================
+
+Box:      40.00000   0.00000   0.00000  Average:  40.00000   0.00000   0.00000
+           0.00000  40.00000   0.00000             0.00000  40.00000   0.00000
+           0.00000   0.00000  40.00000             0.00000   0.00000  40.00000
+Lengths:  40.00000  40.00000  40.00000  Average:  40.00000  40.00000  40.00000
+Angles:   90.00000  90.00000  90.00000  Average:  90.00000  90.00000  90.00000
+Triclinic boundary conditions
+
+Net charge:   0.00000000
+Cutoff Coulomb:  20.00000 [Å]
+Ewald alpha: 0.15515387840337186
+Ewald k-vectors: 7 7 7
+
+
+component 0 (CO2) lambda:  0 occupancy:  1 (1.000000)
+    net charge:   0.00000000 [e]
+
+Amount of molecules per component:
+-------------------------------------------------------------------------------
+Component 0 (CO2)
+    molecules:      0.000000e+00 molecules  (2.887423e-01 +/- 0.000000e+00)
+    number density: 0.000000e+00 molec./A^3 (4.511598e-06 +/- 0.000000e+00)
+    density:        0.000000e+00 kg/m^3     (3.296191e-01 +/- 0.000000e+00)
+
+Average pressure tensor: 
+-------------------------------------------------------------------------------
+ 1.6980e-01 -1.0301e-05 -1.0876e-05 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+-1.0301e-05  1.7009e-01  5.6067e-05 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+-1.0876e-05  5.6067e-05  1.6997e-01 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+Ideal-gas pressure:   1.700500e-01 +/ 0.000000e+00 [bar]
+Excess pressure:     -9.725269e-05 +/ 0.000000e+00 [bar]
+Pressure:             1.699528e-01 +/ 0.000000e+00 [bar]
+
+Total potential energy/kʙ   0.000000e+00 (-1.968350e-02 +/- 0.000000e+00) [K]
+-------------------------------------------------------------------------------
+ExternalField-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Framework-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Molecule-molecule
+    Van der Waals/kʙ        0.000000e+00 (-2.490957e-02 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 (-5.507782e-03 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 ( 1.487806e-02 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 (-4.144209e-03 +/- 0.000000e+00) [K]
+    Molecule Intra/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Polarization energy/kʙ      0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+
+Current cycle: 6000 out of 30000
+===============================================================================
+
+Box:      40.00000   0.00000   0.00000  Average:  40.00000   0.00000   0.00000
+           0.00000  40.00000   0.00000             0.00000  40.00000   0.00000
+           0.00000   0.00000  40.00000             0.00000   0.00000  40.00000
+Lengths:  40.00000  40.00000  40.00000  Average:  40.00000  40.00000  40.00000
+Angles:   90.00000  90.00000  90.00000  Average:  90.00000  90.00000  90.00000
+Triclinic boundary conditions
+
+Net charge:   0.00000000
+Cutoff Coulomb:  20.00000 [Å]
+Ewald alpha: 0.15515387840337186
+Ewald k-vectors: 7 7 7
+
+
+component 0 (CO2) lambda:  0 occupancy:  1 (1.000000)
+    net charge:   0.00000000 [e]
+
+Amount of molecules per component:
+-------------------------------------------------------------------------------
+Component 0 (CO2)
+    molecules:      0.000000e+00 molecules  (2.911181e-01 +/- 0.000000e+00)
+    number density: 0.000000e+00 molec./A^3 (4.548721e-06 +/- 0.000000e+00)
+    density:        0.000000e+00 kg/m^3     (3.323313e-01 +/- 0.000000e+00)
+
+Average pressure tensor: 
+-------------------------------------------------------------------------------
+ 1.7123e-01 -1.0372e-05 -8.7267e-06 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+-1.0372e-05  1.7147e-01  4.5547e-05 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+-8.7267e-06  4.5547e-05  1.7137e-01 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+Ideal-gas pressure:   1.714493e-01 +/ 0.000000e+00 [bar]
+Excess pressure:     -9.078216e-05 +/ 0.000000e+00 [bar]
+Pressure:             1.713585e-01 +/ 0.000000e+00 [bar]
+
+Total potential energy/kʙ   0.000000e+00 (-1.912946e-02 +/- 0.000000e+00) [K]
+-------------------------------------------------------------------------------
+ExternalField-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Framework-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Molecule-molecule
+    Van der Waals/kʙ        0.000000e+00 (-2.076488e-02 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 (-6.233284e-03 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 ( 1.249709e-02 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 (-4.628385e-03 +/- 0.000000e+00) [K]
+    Molecule Intra/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Polarization energy/kʙ      0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+
+Current cycle: 7000 out of 30000
+===============================================================================
+
+Box:      40.00000   0.00000   0.00000  Average:  40.00000   0.00000   0.00000
+           0.00000  40.00000   0.00000             0.00000  40.00000   0.00000
+           0.00000   0.00000  40.00000             0.00000   0.00000  40.00000
+Lengths:  40.00000  40.00000  40.00000  Average:  40.00000  40.00000  40.00000
+Angles:   90.00000  90.00000  90.00000  Average:  90.00000  90.00000  90.00000
+Triclinic boundary conditions
+
+Net charge:   0.00000000
+Cutoff Coulomb:  20.00000 [Å]
+Ewald alpha: 0.15515387840337186
+Ewald k-vectors: 7 7 7
+
+
+component 0 (CO2) lambda:  0 occupancy:  1 (1.000000)
+    net charge:   0.00000000 [e]
+
+Amount of molecules per component:
+-------------------------------------------------------------------------------
+Component 0 (CO2)
+    molecules:      0.000000e+00 molecules  (2.889587e-01 +/- 0.000000e+00)
+    number density: 0.000000e+00 molec./A^3 (4.514980e-06 +/- 0.000000e+00)
+    density:        0.000000e+00 kg/m^3     (3.298662e-01 +/- 0.000000e+00)
+
+Average pressure tensor: 
+-------------------------------------------------------------------------------
+ 1.6999e-01 -8.3684e-06 -7.9865e-06 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+-8.3684e-06  1.7019e-01  3.8763e-05 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+-7.9865e-06  3.8763e-05  1.7011e-01 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+Ideal-gas pressure:   1.701775e-01 +/ 0.000000e+00 [bar]
+Excess pressure:     -8.079808e-05 +/ 0.000000e+00 [bar]
+Pressure:             1.700967e-01 +/ 0.000000e+00 [bar]
+
+Total potential energy/kʙ   0.000000e+00 (-1.717511e-02 +/- 0.000000e+00) [K]
+-------------------------------------------------------------------------------
+ExternalField-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Framework-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Molecule-molecule
+    Van der Waals/kʙ        0.000000e+00 (-1.780270e-02 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 (-6.230421e-03 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 ( 1.074477e-02 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 (-3.886752e-03 +/- 0.000000e+00) [K]
+    Molecule Intra/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Polarization energy/kʙ      0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+
+Current cycle: 8000 out of 30000
+===============================================================================
+
+Box:      40.00000   0.00000   0.00000  Average:  40.00000   0.00000   0.00000
+           0.00000  40.00000   0.00000             0.00000  40.00000   0.00000
+           0.00000   0.00000  40.00000             0.00000   0.00000  40.00000
+Lengths:  40.00000  40.00000  40.00000  Average:  40.00000  40.00000  40.00000
+Angles:   90.00000  90.00000  90.00000  Average:  90.00000  90.00000  90.00000
+Triclinic boundary conditions
+
+Net charge:   0.00000000
+Cutoff Coulomb:  20.00000 [Å]
+Ewald alpha: 0.15515387840337186
+Ewald k-vectors: 7 7 7
+
+
+component 0 (CO2) lambda:  0 occupancy:  1 (1.000000)
+    net charge:   0.00000000 [e]
+
+Amount of molecules per component:
+-------------------------------------------------------------------------------
+Component 0 (CO2)
+    molecules:      1.000000e+00 molecules  (2.874641e-01 +/- 0.000000e+00)
+    number density: 1.562500e-05 molec./A^3 (4.491626e-06 +/- 0.000000e+00)
+    density:        1.141568e+00 kg/m^3     (3.281599e-01 +/- 0.000000e+00)
+
+Average pressure tensor: 
+-------------------------------------------------------------------------------
+ 1.6913e-01 -6.7631e-06 -8.4974e-06 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+-6.7631e-06  1.6931e-01  3.6232e-05 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+-8.4974e-06  3.6232e-05  1.6923e-01 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+Ideal-gas pressure:   1.692973e-01 +/ 0.000000e+00 [bar]
+Excess pressure:     -7.441116e-05 +/ 0.000000e+00 [bar]
+Pressure:             1.692229e-01 +/ 0.000000e+00 [bar]
+
+Total potential energy/kʙ  -1.567347e-02 (-1.602970e-02 +/- 0.000000e+00) [K]
+-------------------------------------------------------------------------------
+ExternalField-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Framework-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Molecule-molecule
+    Van der Waals/kʙ        0.000000e+00 (-1.562631e-02 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ-1.827416e-02 (-6.022945e-03 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 ( 9.361365e-03 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    2.600697e-03 (-3.741802e-03 +/- 0.000000e+00) [K]
+    Molecule Intra/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Polarization energy/kʙ      0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+
+Current cycle: 9000 out of 30000
+===============================================================================
+
+Box:      40.00000   0.00000   0.00000  Average:  40.00000   0.00000   0.00000
+           0.00000  40.00000   0.00000             0.00000  40.00000   0.00000
+           0.00000   0.00000  40.00000             0.00000   0.00000  40.00000
+Lengths:  40.00000  40.00000  40.00000  Average:  40.00000  40.00000  40.00000
+Angles:   90.00000  90.00000  90.00000  Average:  90.00000  90.00000  90.00000
+Triclinic boundary conditions
+
+Net charge:   0.00000000
+Cutoff Coulomb:  20.00000 [Å]
+Ewald alpha: 0.15515387840337186
+Ewald k-vectors: 7 7 7
+
+
+component 0 (CO2) lambda:  0 occupancy:  1 (1.000000)
+    net charge:   0.00000000 [e]
+
+Amount of molecules per component:
+-------------------------------------------------------------------------------
+Component 0 (CO2)
+    molecules:      0.000000e+00 molecules  (2.867459e-01 +/- 0.000000e+00)
+    number density: 0.000000e+00 molec./A^3 (4.480405e-06 +/- 0.000000e+00)
+    density:        0.000000e+00 kg/m^3     (3.273401e-01 +/- 0.000000e+00)
+
+Average pressure tensor: 
+-------------------------------------------------------------------------------
+ 1.6866e-01 -1.1008e-04  6.5974e-05 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+-1.1008e-04  1.6867e-01  1.6683e-04 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+ 6.5974e-05  1.6683e-04  1.6874e-01 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+Ideal-gas pressure:   1.688743e-01 +/ 0.000000e+00 [bar]
+Excess pressure:     -1.836864e-04 +/ 0.000000e+00 [bar]
+Pressure:             1.686906e-01 +/ 0.000000e+00 [bar]
+
+Total potential energy/kʙ   0.000000e+00 (-4.366552e-02 +/- 0.000000e+00) [K]
+-------------------------------------------------------------------------------
+ExternalField-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Framework-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Molecule-molecule
+    Van der Waals/kʙ        0.000000e+00 (-3.089216e-02 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 (-6.246884e-03 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 (-4.390909e-03 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 (-2.135572e-03 +/- 0.000000e+00) [K]
+    Molecule Intra/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Polarization energy/kʙ      0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+
+Current cycle: 10000 out of 30000
+===============================================================================
+
+Box:      40.00000   0.00000   0.00000  Average:  40.00000   0.00000   0.00000
+           0.00000  40.00000   0.00000             0.00000  40.00000   0.00000
+           0.00000   0.00000  40.00000             0.00000   0.00000  40.00000
+Lengths:  40.00000  40.00000  40.00000  Average:  40.00000  40.00000  40.00000
+Angles:   90.00000  90.00000  90.00000  Average:  90.00000  90.00000  90.00000
+Triclinic boundary conditions
+
+Net charge:   0.00000000
+Cutoff Coulomb:  20.00000 [Å]
+Ewald alpha: 0.15515387840337186
+Ewald k-vectors: 7 7 7
+
+
+component 0 (CO2) lambda:  0 occupancy:  1 (1.000000)
+    net charge:   0.00000000 [e]
+
+Amount of molecules per component:
+-------------------------------------------------------------------------------
+Component 0 (CO2)
+    molecules:      0.000000e+00 molecules  (2.849715e-01 +/- 0.000000e+00)
+    number density: 0.000000e+00 molec./A^3 (4.452680e-06 +/- 0.000000e+00)
+    density:        0.000000e+00 kg/m^3     (3.253145e-01 +/- 0.000000e+00)
+
+Average pressure tensor: 
+-------------------------------------------------------------------------------
+ 1.6762e-01 -1.0608e-04  4.8591e-05 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+-1.0608e-04  1.6763e-01  1.4131e-04 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+ 4.8591e-05  1.4131e-04  1.6769e-01 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+Ideal-gas pressure:   1.678293e-01 +/ 0.000000e+00 [bar]
+Excess pressure:     -1.806076e-04 +/ 0.000000e+00 [bar]
+Pressure:             1.676487e-01 +/ 0.000000e+00 [bar]
+
+Total potential energy/kʙ   0.000000e+00 (-4.328324e-02 +/- 0.000000e+00) [K]
+-------------------------------------------------------------------------------
+ExternalField-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Framework-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Molecule-molecule
+    Van der Waals/kʙ        0.000000e+00 (-2.874410e-02 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 (-6.298288e-03 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 (-4.996284e-03 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 (-3.244570e-03 +/- 0.000000e+00) [K]
+    Molecule Intra/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Polarization energy/kʙ      0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+
+Current cycle: 11000 out of 30000
+===============================================================================
+
+Box:      40.00000   0.00000   0.00000  Average:  40.00000   0.00000   0.00000
+           0.00000  40.00000   0.00000             0.00000  40.00000   0.00000
+           0.00000   0.00000  40.00000             0.00000   0.00000  40.00000
+Lengths:  40.00000  40.00000  40.00000  Average:  40.00000  40.00000  40.00000
+Angles:   90.00000  90.00000  90.00000  Average:  90.00000  90.00000  90.00000
+Triclinic boundary conditions
+
+Net charge:   0.00000000
+Cutoff Coulomb:  20.00000 [Å]
+Ewald alpha: 0.15515387840337186
+Ewald k-vectors: 7 7 7
+
+
+component 0 (CO2) lambda:  0 occupancy:  1 (1.000000)
+    net charge:   0.00000000 [e]
+
+Amount of molecules per component:
+-------------------------------------------------------------------------------
+Component 0 (CO2)
+    molecules:      0.000000e+00 molecules  (2.857013e-01 +/- 0.000000e+00)
+    number density: 0.000000e+00 molec./A^3 (4.464083e-06 +/- 0.000000e+00)
+    density:        0.000000e+00 kg/m^3     (3.261476e-01 +/- 0.000000e+00)
+
+Average pressure tensor: 
+-------------------------------------------------------------------------------
+ 1.6806e-01 -9.6911e-05  5.2281e-05 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+-9.6911e-05  1.6808e-01  1.3037e-04 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+ 5.2281e-05  1.3037e-04  1.6813e-01 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+Ideal-gas pressure:   1.682591e-01 +/ 0.000000e+00 [bar]
+Excess pressure:     -1.694971e-04 +/ 0.000000e+00 [bar]
+Pressure:             1.680896e-01 +/ 0.000000e+00 [bar]
+
+Total potential energy/kʙ   0.000000e+00 (-4.064098e-02 +/- 0.000000e+00) [K]
+-------------------------------------------------------------------------------
+ExternalField-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Framework-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Molecule-molecule
+    Van der Waals/kʙ        0.000000e+00 (-2.683814e-02 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 (-6.157779e-03 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 (-4.475736e-03 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 (-3.169320e-03 +/- 0.000000e+00) [K]
+    Molecule Intra/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Polarization energy/kʙ      0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+
+Current cycle: 12000 out of 30000
+===============================================================================
+
+Box:      40.00000   0.00000   0.00000  Average:  40.00000   0.00000   0.00000
+           0.00000  40.00000   0.00000             0.00000  40.00000   0.00000
+           0.00000   0.00000  40.00000             0.00000   0.00000  40.00000
+Lengths:  40.00000  40.00000  40.00000  Average:  40.00000  40.00000  40.00000
+Angles:   90.00000  90.00000  90.00000  Average:  90.00000  90.00000  90.00000
+Triclinic boundary conditions
+
+Net charge:   0.00000000
+Cutoff Coulomb:  20.00000 [Å]
+Ewald alpha: 0.15515387840337186
+Ewald k-vectors: 7 7 7
+
+
+component 0 (CO2) lambda:  0 occupancy:  1 (1.000000)
+    net charge:   0.00000000 [e]
+
+Amount of molecules per component:
+-------------------------------------------------------------------------------
+Component 0 (CO2)
+    molecules:      2.000000e+00 molecules  (2.866428e-01 +/- 0.000000e+00)
+    number density: 3.125000e-05 molec./A^3 (4.478793e-06 +/- 0.000000e+00)
+    density:        2.283137e+00 kg/m^3     (3.272224e-01 +/- 0.000000e+00)
+
+Average pressure tensor: 
+-------------------------------------------------------------------------------
+ 1.6863e-01 -8.8803e-05  4.6991e-05 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+-8.8803e-05  1.6864e-01  1.1892e-04 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+ 4.6991e-05  1.1892e-04  1.6869e-01 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+Ideal-gas pressure:   1.688136e-01 +/ 0.000000e+00 [bar]
+Excess pressure:     -1.578549e-04 +/ 0.000000e+00 [bar]
+Pressure:             1.686557e-01 +/ 0.000000e+00 [bar]
+
+Total potential energy/kʙ  -5.879164e-02 (-3.794080e-02 +/- 0.000000e+00) [K]
+-------------------------------------------------------------------------------
+ExternalField-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Framework-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Molecule-molecule
+    Van der Waals/kʙ        0.000000e+00 (-2.460349e-02 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ-7.309666e-02 (-6.299337e-03 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 (-4.111317e-03 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    1.430501e-02 (-2.926657e-03 +/- 0.000000e+00) [K]
+    Molecule Intra/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Polarization energy/kʙ      0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+
+Current cycle: 13000 out of 30000
+===============================================================================
+
+Box:      40.00000   0.00000   0.00000  Average:  40.00000   0.00000   0.00000
+           0.00000  40.00000   0.00000             0.00000  40.00000   0.00000
+           0.00000   0.00000  40.00000             0.00000   0.00000  40.00000
+Lengths:  40.00000  40.00000  40.00000  Average:  40.00000  40.00000  40.00000
+Angles:   90.00000  90.00000  90.00000  Average:  90.00000  90.00000  90.00000
+Triclinic boundary conditions
+
+Net charge:   0.00000000
+Cutoff Coulomb:  20.00000 [Å]
+Ewald alpha: 0.15515387840337186
+Ewald k-vectors: 7 7 7
+
+
+component 0 (CO2) lambda:  0 occupancy:  1 (1.000000)
+    net charge:   0.00000000 [e]
+
+Amount of molecules per component:
+-------------------------------------------------------------------------------
+Component 0 (CO2)
+    molecules:      0.000000e+00 molecules  (2.858242e-01 +/- 0.000000e+00)
+    number density: 0.000000e+00 molec./A^3 (4.466003e-06 +/- 0.000000e+00)
+    density:        0.000000e+00 kg/m^3     (3.262879e-01 +/- 0.000000e+00)
+
+Average pressure tensor: 
+-------------------------------------------------------------------------------
+ 1.6816e-01 -8.2008e-05  4.3418e-05 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+-8.2008e-05  1.6817e-01  1.0989e-04 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+ 4.3418e-05  1.0989e-04  1.6822e-01 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+Ideal-gas pressure:   1.683315e-01 +/ 0.000000e+00 [bar]
+Excess pressure:     -1.468011e-04 +/ 0.000000e+00 [bar]
+Pressure:             1.681847e-01 +/ 0.000000e+00 [bar]
+
+Total potential energy/kʙ   0.000000e+00 (-3.526462e-02 +/- 0.000000e+00) [K]
+-------------------------------------------------------------------------------
+ExternalField-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Framework-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Molecule-molecule
+    Van der Waals/kʙ        0.000000e+00 (-2.271237e-02 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 (-6.053931e-03 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 (-3.795305e-03 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 (-2.703014e-03 +/- 0.000000e+00) [K]
+    Molecule Intra/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Polarization energy/kʙ      0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+
+Current cycle: 14000 out of 30000
+===============================================================================
+
+Box:      40.00000   0.00000   0.00000  Average:  40.00000   0.00000   0.00000
+           0.00000  40.00000   0.00000             0.00000  40.00000   0.00000
+           0.00000   0.00000  40.00000             0.00000   0.00000  40.00000
+Lengths:  40.00000  40.00000  40.00000  Average:  40.00000  40.00000  40.00000
+Angles:   90.00000  90.00000  90.00000  Average:  90.00000  90.00000  90.00000
+Triclinic boundary conditions
+
+Net charge:   0.00000000
+Cutoff Coulomb:  20.00000 [Å]
+Ewald alpha: 0.15515387840337186
+Ewald k-vectors: 7 7 7
+
+
+component 0 (CO2) lambda:  0 occupancy:  1 (1.000000)
+    net charge:   0.00000000 [e]
+
+Amount of molecules per component:
+-------------------------------------------------------------------------------
+Component 0 (CO2)
+    molecules:      0.000000e+00 molecules  (2.866938e-01 +/- 0.000000e+00)
+    number density: 0.000000e+00 molec./A^3 (4.479591e-06 +/- 0.000000e+00)
+    density:        0.000000e+00 kg/m^3     (3.272806e-01 +/- 0.000000e+00)
+
+Average pressure tensor: 
+-------------------------------------------------------------------------------
+ 1.6870e-01 -8.3601e-05  3.6017e-05 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+-8.3601e-05  1.6870e-01  1.0290e-04 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+ 3.6017e-05  1.0290e-04  1.6874e-01 +/- 0.0000e+00 0.0000e+00 0.0000e+00 [bar]
+Ideal-gas pressure:   1.688436e-01 +/ 0.000000e+00 [bar]
+Excess pressure:     -1.306508e-04 +/ 0.000000e+00 [bar]
+Pressure:             1.687130e-01 +/ 0.000000e+00 [bar]
+
+Total potential energy/kʙ   0.000000e+00 (-3.068505e-02 +/- 0.000000e+00) [K]
+-------------------------------------------------------------------------------
+ExternalField-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Framework-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Molecule-molecule
+    Van der Waals/kʙ        0.000000e+00 (-2.291975e-02 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 (-6.117475e-03 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 (-4.330866e-04 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 (-1.214746e-03 +/- 0.000000e+00) [K]
+    Molecule Intra/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Polarization energy/kʙ      0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+
+Current cycle: 15000 out of 30000
+===============================================================================
+
+Box:      40.00000   0.00000   0.00000  Average:  40.00000   0.00000   0.00000
+           0.00000  40.00000   0.00000             0.00000  40.00000   0.00000
+           0.00000   0.00000  40.00000             0.00000   0.00000  40.00000
+Lengths:  40.00000  40.00000  40.00000  Average:  40.00000  40.00000  40.00000
+Angles:   90.00000  90.00000  90.00000  Average:  90.00000  90.00000  90.00000
+Triclinic boundary conditions
+
+Net charge:   0.00000000
+Cutoff Coulomb:  20.00000 [Å]
+Ewald alpha: 0.15515387840337186
+Ewald k-vectors: 7 7 7
+
+
+component 0 (CO2) lambda:  0 occupancy:  1 (1.000000)
+    net charge:   0.00000000 [e]
+
+Amount of molecules per component:
+-------------------------------------------------------------------------------
+Component 0 (CO2)
+    molecules:      1.000000e+00 molecules  (2.870475e-01 +/- 1.229039e-02)
+    number density: 1.562500e-05 molec./A^3 (4.485118e-06 +/- 1.920374e-07)
+    density:        1.141568e+00 kg/m^3     (3.276844e-01 +/- 1.403032e-02)
+
+Average pressure tensor: 
+-------------------------------------------------------------------------------
+ 1.6905e-01 -1.9469e-04 -5.2600e-05 +/- 7.7007e-03 8.1261e-04 7.5486e-04 [bar]
+-1.9469e-04  1.6827e-01  3.7081e-04 +/- 8.1261e-04 7.6117e-03 1.8855e-03 [bar]
+-5.2600e-05  3.7081e-04  1.6894e-01 +/- 7.5486e-04 1.8855e-03 7.3791e-03 [bar]
+Ideal-gas pressure:   1.690520e-01 +/ 7.238225e-03 [bar]
+Excess pressure:     -2.982738e-04 +/ 1.059369e-03 [bar]
+Pressure:             1.687537e-01 +/ 7.124764e-03 [bar]
+
+Total potential energy/kʙ  -1.993041e-02 (-1.837130e-01 +/- 1.084366e+00) [K]
+-------------------------------------------------------------------------------
+ExternalField-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Framework-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Molecule-molecule
+    Van der Waals/kʙ        0.000000e+00 (-1.498724e-01 +/- 9.307706e-01) [K]
+    Van der Waals (Tail)/kʙ-1.827416e-02 (-6.099504e-03 +/- 1.071316e-03) [K]
+    Coulombic Real/kʙ       0.000000e+00 (-2.667726e-02 +/- 1.726791e-01) [K]
+    Coulombic Fourier/kʙ   -1.656246e-03 (-1.063821e-03 +/- 1.457125e-02) [K]
+    Molecule Intra/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Polarization energy/kʙ      0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+
+Current cycle: 16000 out of 30000
+===============================================================================
+
+Box:      40.00000   0.00000   0.00000  Average:  40.00000   0.00000   0.00000
+           0.00000  40.00000   0.00000             0.00000  40.00000   0.00000
+           0.00000   0.00000  40.00000             0.00000   0.00000  40.00000
+Lengths:  40.00000  40.00000  40.00000  Average:  40.00000  40.00000  40.00000
+Angles:   90.00000  90.00000  90.00000  Average:  90.00000  90.00000  90.00000
+Triclinic boundary conditions
+
+Net charge:   0.00000000
+Cutoff Coulomb:  20.00000 [Å]
+Ewald alpha: 0.15515387840337186
+Ewald k-vectors: 7 7 7
+
+
+component 0 (CO2) lambda:  0 occupancy:  1 (1.000000)
+    net charge:   0.00000000 [e]
+
+Amount of molecules per component:
+-------------------------------------------------------------------------------
+Component 0 (CO2)
+    molecules:      0.000000e+00 molecules  (2.864196e-01 +/- 1.160303e-02)
+    number density: 0.000000e+00 molec./A^3 (4.475306e-06 +/- 1.812974e-07)
+    density:        0.000000e+00 kg/m^3     (3.269676e-01 +/- 1.324566e-02)
+
+Average pressure tensor: 
+-------------------------------------------------------------------------------
+ 1.6868e-01 -1.5366e-04 -6.2666e-05 +/- 6.7863e-03 4.2508e-04 6.5361e-04 [bar]
+-1.5366e-04  1.6759e-01  4.1147e-04 +/- 4.2508e-04 9.2421e-03 1.7138e-03 [bar]
+-6.2666e-05  4.1147e-04  1.6858e-01 +/- 6.5361e-04 1.7138e-03 6.9452e-03 [bar]
+Ideal-gas pressure:   1.686821e-01 +/ 6.833417e-03 [bar]
+Excess pressure:     -4.002463e-04 +/ 1.421712e-03 [bar]
+Pressure:             1.682819e-01 +/ 7.195201e-03 [bar]
+
+Total potential energy/kʙ   0.000000e+00 (-2.005552e-01 +/- 9.467548e-01) [K]
+-------------------------------------------------------------------------------
+ExternalField-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Framework-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Molecule-molecule
+    Van der Waals/kʙ        0.000000e+00 (-1.580013e-01 +/- 7.755678e-01) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 (-6.197921e-03 +/- 2.660206e-04) [K]
+    Coulombic Real/kʙ       0.000000e+00 (-3.507821e-02 +/- 1.847152e-01) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 (-1.277752e-03 +/- 1.054799e-02) [K]
+    Molecule Intra/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Polarization energy/kʙ      0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+
+Current cycle: 17000 out of 30000
+===============================================================================
+
+Box:      40.00000   0.00000   0.00000  Average:  40.00000   0.00000   0.00000
+           0.00000  40.00000   0.00000             0.00000  40.00000   0.00000
+           0.00000   0.00000  40.00000             0.00000   0.00000  40.00000
+Lengths:  40.00000  40.00000  40.00000  Average:  40.00000  40.00000  40.00000
+Angles:   90.00000  90.00000  90.00000  Average:  90.00000  90.00000  90.00000
+Triclinic boundary conditions
+
+Net charge:   0.00000000
+Cutoff Coulomb:  20.00000 [Å]
+Ewald alpha: 0.15515387840337186
+Ewald k-vectors: 7 7 7
+
+
+component 0 (CO2) lambda:  0 occupancy:  1 (1.000000)
+    net charge:   0.00000000 [e]
+
+Amount of molecules per component:
+-------------------------------------------------------------------------------
+Component 0 (CO2)
+    molecules:      0.000000e+00 molecules  (2.872772e-01 +/- 1.220133e-02)
+    number density: 0.000000e+00 molec./A^3 (4.488707e-06 +/- 1.906458e-07)
+    density:        0.000000e+00 kg/m^3     (3.279466e-01 +/- 1.392866e-02)
+
+Average pressure tensor: 
+-------------------------------------------------------------------------------
+ 1.6919e-01 -1.5177e-04 -6.4168e-05 +/- 7.4360e-03 3.6449e-04 5.6125e-04 [bar]
+-1.5177e-04  1.6815e-01  3.9174e-04 +/- 3.6449e-04 7.5670e-03 1.3472e-03 [bar]
+-6.4168e-05  3.9174e-04  1.6909e-01 +/- 5.6125e-04 1.3472e-03 7.3343e-03 [bar]
+Ideal-gas pressure:   1.691872e-01 +/ 7.185775e-03 [bar]
+Excess pressure:     -3.762246e-04 +/ 1.081331e-03 [bar]
+Pressure:             1.688110e-01 +/ 7.091836e-03 [bar]
+
+Total potential energy/kʙ   0.000000e+00 (-1.884810e-01 +/- 7.371494e-01) [K]
+-------------------------------------------------------------------------------
+ExternalField-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Framework-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Molecule-molecule
+    Van der Waals/kʙ        0.000000e+00 (-1.493211e-01 +/- 6.093853e-01) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 (-6.295509e-03 +/- 2.532873e-04) [K]
+    Coulombic Real/kʙ       0.000000e+00 (-3.236609e-02 +/- 1.440971e-01) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 (-4.983684e-04 +/- 1.265670e-02) [K]
+    Molecule Intra/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Polarization energy/kʙ      0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+
+Current cycle: 18000 out of 30000
+===============================================================================
+
+Box:      40.00000   0.00000   0.00000  Average:  40.00000   0.00000   0.00000
+           0.00000  40.00000   0.00000             0.00000  40.00000   0.00000
+           0.00000   0.00000  40.00000             0.00000   0.00000  40.00000
+Lengths:  40.00000  40.00000  40.00000  Average:  40.00000  40.00000  40.00000
+Angles:   90.00000  90.00000  90.00000  Average:  90.00000  90.00000  90.00000
+Triclinic boundary conditions
+
+Net charge:   0.00000000
+Cutoff Coulomb:  20.00000 [Å]
+Ewald alpha: 0.15515387840337186
+Ewald k-vectors: 7 7 7
+
+
+component 0 (CO2) lambda:  0 occupancy:  1 (1.000000)
+    net charge:   0.00000000 [e]
+
+Amount of molecules per component:
+-------------------------------------------------------------------------------
+Component 0 (CO2)
+    molecules:      0.000000e+00 molecules  (2.894284e-01 +/- 1.717384e-02)
+    number density: 0.000000e+00 molec./A^3 (4.522318e-06 +/- 2.683413e-07)
+    density:        0.000000e+00 kg/m^3     (3.304023e-01 +/- 1.960512e-02)
+
+Average pressure tensor: 
+-------------------------------------------------------------------------------
+ 1.7045e-01 -1.4288e-04 -6.2430e-05 +/- 1.0650e-02 3.0350e-04 4.9080e-04 [bar]
+-1.4288e-04  1.6948e-01  3.6559e-04 +/- 3.0350e-04 8.3149e-03 1.0770e-03 [bar]
+-6.2430e-05  3.6559e-04  1.7036e-01 +/- 4.9080e-04 1.0770e-03 1.0270e-02 [bar]
+Ideal-gas pressure:   1.704541e-01 +/ 1.011426e-02 [bar]
+Excess pressure:     -3.586097e-04 +/ 8.798030e-04 [bar]
+Pressure:             1.700955e-01 +/ 9.615363e-03 [bar]
+
+Total potential energy/kʙ   0.000000e+00 (-1.788336e-01 +/- 6.085520e-01) [K]
+-------------------------------------------------------------------------------
+ExternalField-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Framework-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Molecule-molecule
+    Van der Waals/kʙ        0.000000e+00 (-1.413561e-01 +/- 5.027260e-01) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 (-6.351819e-03 +/- 4.806594e-04) [K]
+    Coulombic Real/kʙ       0.000000e+00 (-3.068080e-02 +/- 1.216217e-01) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 (-4.449395e-04 +/- 1.153568e-02) [K]
+    Molecule Intra/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Polarization energy/kʙ      0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+
+Current cycle: 19000 out of 30000
+===============================================================================
+
+Box:      40.00000   0.00000   0.00000  Average:  40.00000   0.00000   0.00000
+           0.00000  40.00000   0.00000             0.00000  40.00000   0.00000
+           0.00000   0.00000  40.00000             0.00000   0.00000  40.00000
+Lengths:  40.00000  40.00000  40.00000  Average:  40.00000  40.00000  40.00000
+Angles:   90.00000  90.00000  90.00000  Average:  90.00000  90.00000  90.00000
+Triclinic boundary conditions
+
+Net charge:   0.00000000
+Cutoff Coulomb:  20.00000 [Å]
+Ewald alpha: 0.15515387840337186
+Ewald k-vectors: 7 7 7
+
+
+component 0 (CO2) lambda:  0 occupancy:  1 (1.000000)
+    net charge:   0.00000000 [e]
+
+Amount of molecules per component:
+-------------------------------------------------------------------------------
+Component 0 (CO2)
+    molecules:      0.000000e+00 molecules  (2.877743e-01 +/- 1.790982e-02)
+    number density: 0.000000e+00 molec./A^3 (4.496474e-06 +/- 2.798409e-07)
+    density:        0.000000e+00 kg/m^3     (3.285141e-01 +/- 2.044528e-02)
+
+Average pressure tensor: 
+-------------------------------------------------------------------------------
+ 1.6948e-01 -1.3559e-04 -5.8582e-05 +/- 1.1064e-02 3.0431e-04 4.9094e-04 [bar]
+-1.3559e-04  1.6854e-01  3.4369e-04 +/- 3.0431e-04 8.7971e-03 1.0790e-03 [bar]
+-5.8582e-05  3.4369e-04  1.6939e-01 +/- 4.9094e-04 1.0790e-03 1.0694e-02 [bar]
+Ideal-gas pressure:   1.694800e-01 +/ 1.054769e-02 [bar]
+Excess pressure:     -3.449706e-04 +/ 8.807834e-04 [bar]
+Pressure:             1.691350e-01 +/ 1.005803e-02 [bar]
+
+Total potential energy/kʙ   0.000000e+00 (-1.707512e-01 +/- 6.090609e-01) [K]
+-------------------------------------------------------------------------------
+ExternalField-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Framework-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Molecule-molecule
+    Van der Waals/kʙ        0.000000e+00 (-1.343124e-01 +/- 5.031928e-01) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 (-6.402206e-03 +/- 5.012436e-04) [K]
+    Coulombic Real/kʙ       0.000000e+00 (-2.920256e-02 +/- 1.217068e-01) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 (-8.340961e-04 +/- 1.159621e-02) [K]
+    Molecule Intra/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Polarization energy/kʙ      0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+
+Current cycle: 20000 out of 30000
+===============================================================================
+
+Box:      40.00000   0.00000   0.00000  Average:  40.00000   0.00000   0.00000
+           0.00000  40.00000   0.00000             0.00000  40.00000   0.00000
+           0.00000   0.00000  40.00000             0.00000   0.00000  40.00000
+Lengths:  40.00000  40.00000  40.00000  Average:  40.00000  40.00000  40.00000
+Angles:   90.00000  90.00000  90.00000  Average:  90.00000  90.00000  90.00000
+Triclinic boundary conditions
+
+Net charge:   0.00000000
+Cutoff Coulomb:  20.00000 [Å]
+Ewald alpha: 0.15515387840337186
+Ewald k-vectors: 7 7 7
+
+
+component 0 (CO2) lambda:  0 occupancy:  1 (1.000000)
+    net charge:   0.00000000 [e]
+
+Amount of molecules per component:
+-------------------------------------------------------------------------------
+Component 0 (CO2)
+    molecules:      0.000000e+00 molecules  (2.873356e-01 +/- 1.833328e-02)
+    number density: 0.000000e+00 molec./A^3 (4.489619e-06 +/- 2.864575e-07)
+    density:        0.000000e+00 kg/m^3     (3.280133e-01 +/- 2.092870e-02)
+
+Average pressure tensor: 
+-------------------------------------------------------------------------------
+ 1.6922e-01 -1.2915e-04 -5.5325e-05 +/- 1.1304e-02 3.0637e-04 4.9127e-04 [bar]
+-1.2915e-04  1.6833e-01  3.2668e-04 +/- 3.0637e-04 9.0286e-03 1.0835e-03 [bar]
+-5.5325e-05  3.2668e-04  1.6913e-01 +/- 4.9127e-04 1.0835e-03 1.0935e-02 [bar]
+Ideal-gas pressure:   1.692216e-01 +/ 1.079709e-02 [bar]
+Excess pressure:     -3.286056e-04 +/ 8.845315e-04 [bar]
+Pressure:             1.688930e-01 +/ 1.029816e-02 [bar]
+
+Total potential energy/kʙ   0.000000e+00 (-1.623731e-01 +/- 6.106343e-01) [K]
+-------------------------------------------------------------------------------
+ExternalField-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Framework-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Molecule-molecule
+    Van der Waals/kʙ        0.000000e+00 (-1.276001e-01 +/- 5.044852e-01) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 (-6.264906e-03 +/- 5.537564e-04) [K]
+    Coulombic Real/kʙ       0.000000e+00 (-2.775925e-02 +/- 1.219499e-01) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 (-7.488657e-04 +/- 1.157263e-02) [K]
+    Molecule Intra/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Polarization energy/kʙ      0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+
+Current cycle: 21000 out of 30000
+===============================================================================
+
+Box:      40.00000   0.00000   0.00000  Average:  40.00000   0.00000   0.00000
+           0.00000  40.00000   0.00000             0.00000  40.00000   0.00000
+           0.00000   0.00000  40.00000             0.00000   0.00000  40.00000
+Lengths:  40.00000  40.00000  40.00000  Average:  40.00000  40.00000  40.00000
+Angles:   90.00000  90.00000  90.00000  Average:  90.00000  90.00000  90.00000
+Triclinic boundary conditions
+
+Net charge:   0.00000000
+Cutoff Coulomb:  20.00000 [Å]
+Ewald alpha: 0.15515387840337186
+Ewald k-vectors: 7 7 7
+
+
+component 0 (CO2) lambda:  0 occupancy:  1 (1.000000)
+    net charge:   0.00000000 [e]
+
+Amount of molecules per component:
+-------------------------------------------------------------------------------
+Component 0 (CO2)
+    molecules:      0.000000e+00 molecules  (2.873197e-01 +/- 1.513656e-02)
+    number density: 0.000000e+00 molec./A^3 (4.489370e-06 +/- 2.365087e-07)
+    density:        0.000000e+00 kg/m^3     (3.279951e-01 +/- 1.727942e-02)
+
+Average pressure tensor: 
+-------------------------------------------------------------------------------
+ 1.6921e-01 -1.2487e-04 -5.7951e-05 +/- 9.0946e-03 1.8935e-04 2.5792e-04 [bar]
+-1.2487e-04  1.6836e-01  3.0658e-04 +/- 1.8935e-04 7.7830e-03 6.5706e-04 [bar]
+-5.7951e-05  3.0658e-04  1.6912e-01 +/- 2.5792e-04 6.5706e-04 8.9150e-03 [bar]
+Ideal-gas pressure:   1.692122e-01 +/ 8.914428e-03 [bar]
+Excess pressure:     -3.140554e-04 +/ 5.262759e-04 [bar]
+Pressure:             1.688982e-01 +/ 8.554112e-03 [bar]
+
+Total potential energy/kʙ   0.000000e+00 (-1.547639e-01 +/- 3.469309e-01) [K]
+-------------------------------------------------------------------------------
+ExternalField-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Framework-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Molecule-molecule
+    Van der Waals/kʙ        0.000000e+00 (-1.221150e-01 +/- 2.851475e-01) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 (-6.184165e-03 +/- 1.010702e-03) [K]
+    Coulombic Real/kʙ       0.000000e+00 (-2.553411e-02 +/- 7.011717e-02) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 (-9.306264e-04 +/- 6.640131e-03) [K]
+    Molecule Intra/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Polarization energy/kʙ      0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+
+Current cycle: 22000 out of 30000
+===============================================================================
+
+Box:      40.00000   0.00000   0.00000  Average:  40.00000   0.00000   0.00000
+           0.00000  40.00000   0.00000             0.00000  40.00000   0.00000
+           0.00000   0.00000  40.00000             0.00000   0.00000  40.00000
+Lengths:  40.00000  40.00000  40.00000  Average:  40.00000  40.00000  40.00000
+Angles:   90.00000  90.00000  90.00000  Average:  90.00000  90.00000  90.00000
+Triclinic boundary conditions
+
+Net charge:   0.00000000
+Cutoff Coulomb:  20.00000 [Å]
+Ewald alpha: 0.15515387840337186
+Ewald k-vectors: 7 7 7
+
+
+component 0 (CO2) lambda:  0 occupancy:  1 (1.000000)
+    net charge:   0.00000000 [e]
+
+Amount of molecules per component:
+-------------------------------------------------------------------------------
+Component 0 (CO2)
+    molecules:      0.000000e+00 molecules  (2.865779e-01 +/- 1.554900e-02)
+    number density: 0.000000e+00 molec./A^3 (4.477779e-06 +/- 2.429531e-07)
+    density:        0.000000e+00 kg/m^3     (3.271483e-01 +/- 1.775024e-02)
+
+Average pressure tensor: 
+-------------------------------------------------------------------------------
+ 1.6877e-01 -1.1926e-04 -5.5053e-05 +/- 9.3334e-03 1.9007e-04 2.5871e-04 [bar]
+-1.1926e-04  1.6796e-01  2.9291e-04 +/- 1.9007e-04 8.0310e-03 6.4867e-04 [bar]
+-5.5053e-05  2.9291e-04  1.6869e-01 +/- 2.5871e-04 6.4867e-04 9.1560e-03 [bar]
+Ideal-gas pressure:   1.687754e-01 +/ 9.157327e-03 [bar]
+Excess pressure:     -3.007267e-04 +/ 5.266617e-04 [bar]
+Pressure:             1.684746e-01 +/ 8.797604e-03 [bar]
+
+Total potential energy/kʙ   0.000000e+00 (-1.479954e-01 +/- 3.463403e-01) [K]
+-------------------------------------------------------------------------------
+ExternalField-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Framework-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Molecule-molecule
+    Van der Waals/kʙ        0.000000e+00 (-1.165668e-01 +/- 2.849226e-01) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 (-6.243604e-03 +/- 5.541071e-04) [K]
+    Coulombic Real/kʙ       0.000000e+00 (-2.436210e-02 +/- 6.948683e-02) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 (-8.228330e-04 +/- 6.258590e-03) [K]
+    Molecule Intra/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Polarization energy/kʙ      0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+
+Current cycle: 23000 out of 30000
+===============================================================================
+
+Box:      40.00000   0.00000   0.00000  Average:  40.00000   0.00000   0.00000
+           0.00000  40.00000   0.00000             0.00000  40.00000   0.00000
+           0.00000   0.00000  40.00000             0.00000   0.00000  40.00000
+Lengths:  40.00000  40.00000  40.00000  Average:  40.00000  40.00000  40.00000
+Angles:   90.00000  90.00000  90.00000  Average:  90.00000  90.00000  90.00000
+Triclinic boundary conditions
+
+Net charge:   0.00000000
+Cutoff Coulomb:  20.00000 [Å]
+Ewald alpha: 0.15515387840337186
+Ewald k-vectors: 7 7 7
+
+
+component 0 (CO2) lambda:  0 occupancy:  1 (1.000000)
+    net charge:   0.00000000 [e]
+
+Amount of molecules per component:
+-------------------------------------------------------------------------------
+Component 0 (CO2)
+    molecules:      0.000000e+00 molecules  (2.871180e-01 +/- 1.238975e-02)
+    number density: 0.000000e+00 molec./A^3 (4.486218e-06 +/- 1.935898e-07)
+    density:        0.000000e+00 kg/m^3     (3.277648e-01 +/- 1.414375e-02)
+
+Average pressure tensor: 
+-------------------------------------------------------------------------------
+ 1.6908e-01 -1.2397e-04 -3.1982e-05 +/- 7.5315e-03 1.7321e-04 2.7990e-04 [bar]
+-1.2397e-04  1.6830e-01  2.8112e-04 +/- 1.7321e-04 6.1457e-03 6.4282e-04 [bar]
+-3.1982e-05  2.8112e-04  1.6896e-01 +/- 2.7990e-04 6.4282e-04 7.4395e-03 [bar]
+Ideal-gas pressure:   1.690934e-01 +/ 7.296740e-03 [bar]
+Excess pressure:     -3.114967e-04 +/ 4.914672e-04 [bar]
+Pressure:             1.687819e-01 +/ 6.988742e-03 [bar]
+
+Total potential energy/kʙ   0.000000e+00 (-1.461622e-01 +/- 3.401053e-01) [K]
+-------------------------------------------------------------------------------
+ExternalField-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Framework-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Molecule-molecule
+    Van der Waals/kʙ        0.000000e+00 (-1.191792e-01 +/- 2.752277e-01) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 (-6.377294e-03 +/- 2.638219e-04) [K]
+    Coulombic Real/kʙ       0.000000e+00 (-1.991681e-02 +/- 7.486322e-02) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 (-6.888621e-04 +/- 6.097649e-03) [K]
+    Molecule Intra/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Polarization energy/kʙ      0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+
+Current cycle: 24000 out of 30000
+===============================================================================
+
+Box:      40.00000   0.00000   0.00000  Average:  40.00000   0.00000   0.00000
+           0.00000  40.00000   0.00000             0.00000  40.00000   0.00000
+           0.00000   0.00000  40.00000             0.00000   0.00000  40.00000
+Lengths:  40.00000  40.00000  40.00000  Average:  40.00000  40.00000  40.00000
+Angles:   90.00000  90.00000  90.00000  Average:  90.00000  90.00000  90.00000
+Triclinic boundary conditions
+
+Net charge:   0.00000000
+Cutoff Coulomb:  20.00000 [Å]
+Ewald alpha: 0.15515387840337186
+Ewald k-vectors: 7 7 7
+
+
+component 0 (CO2) lambda:  0 occupancy:  1 (1.000000)
+    net charge:   0.00000000 [e]
+
+Amount of molecules per component:
+-------------------------------------------------------------------------------
+Component 0 (CO2)
+    molecules:      0.000000e+00 molecules  (2.874047e-01 +/- 1.105782e-02)
+    number density: 0.000000e+00 molec./A^3 (4.490698e-06 +/- 1.727785e-07)
+    density:        0.000000e+00 kg/m^3     (3.280921e-01 +/- 1.262326e-02)
+
+Average pressure tensor: 
+-------------------------------------------------------------------------------
+ 1.6925e-01 -1.1797e-04 -2.9966e-05 +/- 6.7695e-03 1.7739e-04 2.7665e-04 [bar]
+-1.1797e-04  1.6850e-01  2.6915e-04 +/- 1.7739e-04 5.3420e-03 6.4133e-04 [bar]
+-2.9966e-05  2.6915e-04  1.6914e-01 +/- 2.7665e-04 6.4133e-04 6.6321e-03 [bar]
+Ideal-gas pressure:   1.692623e-01 +/ 6.512323e-03 [bar]
+Excess pressure:     -3.004102e-04 +/ 4.959222e-04 [bar]
+Pressure:             1.689619e-01 +/ 6.192406e-03 [bar]
+
+Total potential energy/kʙ   0.000000e+00 (-1.405514e-01 +/- 3.407738e-01) [K]
+-------------------------------------------------------------------------------
+ExternalField-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Framework-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Molecule-molecule
+    Van der Waals/kʙ        0.000000e+00 (-1.143504e-01 +/- 2.765921e-01) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 (-6.347627e-03 +/- 2.518368e-04) [K]
+    Coulombic Real/kʙ       0.000000e+00 (-1.910080e-02 +/- 7.351350e-02) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 (-7.526036e-04 +/- 6.110903e-03) [K]
+    Molecule Intra/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Polarization energy/kʙ      0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+
+Current cycle: 25000 out of 30000
+===============================================================================
+
+Box:      40.00000   0.00000   0.00000  Average:  40.00000   0.00000   0.00000
+           0.00000  40.00000   0.00000             0.00000  40.00000   0.00000
+           0.00000   0.00000  40.00000             0.00000   0.00000  40.00000
+Lengths:  40.00000  40.00000  40.00000  Average:  40.00000  40.00000  40.00000
+Angles:   90.00000  90.00000  90.00000  Average:  90.00000  90.00000  90.00000
+Triclinic boundary conditions
+
+Net charge:   0.00000000
+Cutoff Coulomb:  20.00000 [Å]
+Ewald alpha: 0.15515387840337186
+Ewald k-vectors: 7 7 7
+
+
+component 0 (CO2) lambda:  0 occupancy:  1 (1.000000)
+    net charge:   0.00000000 [e]
+
+Amount of molecules per component:
+-------------------------------------------------------------------------------
+Component 0 (CO2)
+    molecules:      0.000000e+00 molecules  (2.878285e-01 +/- 1.108365e-02)
+    number density: 0.000000e+00 molec./A^3 (4.497320e-06 +/- 1.731821e-07)
+    density:        0.000000e+00 kg/m^3     (3.285759e-01 +/- 1.265275e-02)
+
+Average pressure tensor: 
+-------------------------------------------------------------------------------
+ 1.6949e-01 -1.2770e-04 -2.7601e-05 +/- 6.7833e-03 1.7829e-04 2.7668e-04 [bar]
+-1.2770e-04  1.6875e-01  2.5814e-04 +/- 1.7829e-04 5.3598e-03 6.4165e-04 [bar]
+-2.7601e-05  2.5814e-04  1.6939e-01 +/- 2.7668e-04 6.4165e-04 6.6480e-03 [bar]
+Ideal-gas pressure:   1.695119e-01 +/ 6.527535e-03 [bar]
+Excess pressure:     -3.017583e-04 +/ 4.959282e-04 [bar]
+Pressure:             1.692101e-01 +/ 6.208226e-03 [bar]
+
+Total potential energy/kʙ   0.000000e+00 (-1.381947e-01 +/- 3.408027e-01) [K]
+-------------------------------------------------------------------------------
+ExternalField-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Framework-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Molecule-molecule
+    Van der Waals/kʙ        0.000000e+00 (-1.113497e-01 +/- 2.766487e-01) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 (-6.503001e-03 +/- 3.769948e-04) [K]
+    Coulombic Real/kʙ       0.000000e+00 (-1.902554e-02 +/- 7.351366e-02) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 (-1.316435e-03 +/- 6.197975e-03) [K]
+    Molecule Intra/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Polarization energy/kʙ      0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+
+Current cycle: 26000 out of 30000
+===============================================================================
+
+Box:      40.00000   0.00000   0.00000  Average:  40.00000   0.00000   0.00000
+           0.00000  40.00000   0.00000             0.00000  40.00000   0.00000
+           0.00000   0.00000  40.00000             0.00000   0.00000  40.00000
+Lengths:  40.00000  40.00000  40.00000  Average:  40.00000  40.00000  40.00000
+Angles:   90.00000  90.00000  90.00000  Average:  90.00000  90.00000  90.00000
+Triclinic boundary conditions
+
+Net charge:   0.00000000
+Cutoff Coulomb:  20.00000 [Å]
+Ewald alpha: 0.15515387840337186
+Ewald k-vectors: 7 7 7
+
+
+component 0 (CO2) lambda:  0 occupancy:  1 (1.000000)
+    net charge:   0.00000000 [e]
+
+Amount of molecules per component:
+-------------------------------------------------------------------------------
+Component 0 (CO2)
+    molecules:      0.000000e+00 molecules  (2.883351e-01 +/- 1.118578e-02)
+    number density: 0.000000e+00 molec./A^3 (4.505235e-06 +/- 1.747778e-07)
+    density:        0.000000e+00 kg/m^3     (3.291542e-01 +/- 1.276933e-02)
+
+Average pressure tensor: 
+-------------------------------------------------------------------------------
+ 1.6941e-01 -1.1769e-04  9.5017e-05 +/- 6.7752e-03 1.7739e-04 3.5952e-04 [bar]
+-1.1769e-04  1.6908e-01  2.4275e-04 +/- 1.7739e-04 5.4432e-03 6.4316e-04 [bar]
+ 9.5017e-05  2.4275e-04  1.6966e-01 +/- 3.5952e-04 6.4316e-04 6.6995e-03 [bar]
+Ideal-gas pressure:   1.698102e-01 +/ 6.587681e-03 [bar]
+Excess pressure:     -4.292925e-04 +/ 5.495357e-04 [bar]
+Pressure:             1.693809e-01 +/ 6.238480e-03 [bar]
+
+Total potential energy/kʙ   0.000000e+00 (-1.676175e-01 +/- 3.443669e-01) [K]
+-------------------------------------------------------------------------------
+ExternalField-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Framework-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Molecule-molecule
+    Van der Waals/kʙ        0.000000e+00 (-1.237836e-01 +/- 2.771290e-01) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 (-6.590221e-03 +/- 5.076599e-04) [K]
+    Coulombic Real/kʙ       0.000000e+00 (-3.639959e-02 +/- 8.008296e-02) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 (-8.440967e-04 +/- 6.113199e-03) [K]
+    Molecule Intra/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Polarization energy/kʙ      0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+
+Current cycle: 27000 out of 30000
+===============================================================================
+
+Box:      40.00000   0.00000   0.00000  Average:  40.00000   0.00000   0.00000
+           0.00000  40.00000   0.00000             0.00000  40.00000   0.00000
+           0.00000   0.00000  40.00000             0.00000   0.00000  40.00000
+Lengths:  40.00000  40.00000  40.00000  Average:  40.00000  40.00000  40.00000
+Angles:   90.00000  90.00000  90.00000  Average:  90.00000  90.00000  90.00000
+Triclinic boundary conditions
+
+Net charge:   0.00000000
+Cutoff Coulomb:  20.00000 [Å]
+Ewald alpha: 0.15515387840337186
+Ewald k-vectors: 7 7 7
+
+
+component 0 (CO2) lambda:  0 occupancy:  1 (1.000000)
+    net charge:   0.00000000 [e]
+
+Amount of molecules per component:
+-------------------------------------------------------------------------------
+Component 0 (CO2)
+    molecules:      0.000000e+00 molecules  (2.875449e-01 +/- 7.501218e-03)
+    number density: 0.000000e+00 molec./A^3 (4.492889e-06 +/- 1.172065e-07)
+    density:        0.000000e+00 kg/m^3     (3.282522e-01 +/- 8.563155e-03)
+
+Average pressure tensor: 
+-------------------------------------------------------------------------------
+ 1.6896e-01 -1.2044e-04  9.6525e-05 +/- 4.8146e-03 1.2054e-04 6.7373e-04 [bar]
+-1.2044e-04  1.6865e-01  2.2799e-04 +/- 1.2054e-04 3.6771e-03 4.8189e-04 [bar]
+ 9.6525e-05  2.2799e-04  1.6918e-01 +/- 6.7373e-04 4.8189e-04 4.4857e-03 [bar]
+Ideal-gas pressure:   1.693449e-01 +/ 4.417720e-03 [bar]
+Excess pressure:     -4.158036e-04 +/ 6.788951e-04 [bar]
+Pressure:             1.689291e-01 +/ 4.189562e-03 [bar]
+
+Total potential energy/kʙ   0.000000e+00 (-1.613131e-01 +/- 2.533578e-01) [K]
+-------------------------------------------------------------------------------
+ExternalField-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Framework-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Molecule-molecule
+    Van der Waals/kʙ        0.000000e+00 (-1.211473e-01 +/- 1.900572e-01) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 (-6.637155e-03 +/- 1.473728e-03) [K]
+    Coulombic Real/kʙ       0.000000e+00 (-3.172334e-02 +/- 8.130900e-02) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 (-1.805277e-03 +/- 6.774099e-03) [K]
+    Molecule Intra/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Polarization energy/kʙ      0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+
+Current cycle: 28000 out of 30000
+===============================================================================
+
+Box:      40.00000   0.00000   0.00000  Average:  40.00000   0.00000   0.00000
+           0.00000  40.00000   0.00000             0.00000  40.00000   0.00000
+           0.00000   0.00000  40.00000             0.00000   0.00000  40.00000
+Lengths:  40.00000  40.00000  40.00000  Average:  40.00000  40.00000  40.00000
+Angles:   90.00000  90.00000  90.00000  Average:  90.00000  90.00000  90.00000
+Triclinic boundary conditions
+
+Net charge:   0.00000000
+Cutoff Coulomb:  20.00000 [Å]
+Ewald alpha: 0.15515387840337186
+Ewald k-vectors: 7 7 7
+
+
+component 0 (CO2) lambda:  0 occupancy:  1 (1.000000)
+    net charge:   0.00000000 [e]
+
+Amount of molecules per component:
+-------------------------------------------------------------------------------
+Component 0 (CO2)
+    molecules:      1.000000e+00 molecules  (2.879897e-01 +/- 7.803625e-03)
+    number density: 1.562500e-05 molec./A^3 (4.499839e-06 +/- 1.219316e-07)
+    density:        1.141568e+00 kg/m^3     (3.287600e-01 +/- 8.908372e-03)
+
+Average pressure tensor: 
+-------------------------------------------------------------------------------
+ 1.6924e-01 -1.2151e-04  9.6244e-05 +/- 4.5751e-03 1.2068e-04 5.2948e-04 [bar]
+-1.2151e-04  1.6888e-01  2.5677e-04 +/- 1.2068e-04 3.8941e-03 4.3611e-04 [bar]
+ 9.6244e-05  2.5677e-04  1.6942e-01 +/- 5.2948e-04 4.3611e-04 4.6138e-03 [bar]
+Ideal-gas pressure:   1.696068e-01 +/ 4.595817e-03 [bar]
+Excess pressure:     -4.269469e-04 +/ 5.991037e-04 [bar]
+Pressure:             1.691799e-01 +/ 4.265731e-03 [bar]
+
+Total potential energy/kʙ  -1.443789e-02 (-1.610814e-01 +/- 2.438444e-01) [K]
+-------------------------------------------------------------------------------
+ExternalField-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Framework-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Molecule-molecule
+    Van der Waals/kʙ        0.000000e+00 (-1.237447e-01 +/- 1.904628e-01) [K]
+    Van der Waals (Tail)/kʙ-1.827416e-02 (-6.667689e-03 +/- 1.254924e-03) [K]
+    Coulombic Real/kʙ       0.000000e+00 (-2.920888e-02 +/- 6.350656e-02) [K]
+    Coulombic Fourier/kʙ    3.836275e-03 (-1.460156e-03 +/- 4.972674e-03) [K]
+    Molecule Intra/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Polarization energy/kʙ      0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+
+Current cycle: 29000 out of 30000
+===============================================================================
+
+Box:      40.00000   0.00000   0.00000  Average:  40.00000   0.00000   0.00000
+           0.00000  40.00000   0.00000             0.00000  40.00000   0.00000
+           0.00000   0.00000  40.00000             0.00000   0.00000  40.00000
+Lengths:  40.00000  40.00000  40.00000  Average:  40.00000  40.00000  40.00000
+Angles:   90.00000  90.00000  90.00000  Average:  90.00000  90.00000  90.00000
+Triclinic boundary conditions
+
+Net charge:   0.00000000
+Cutoff Coulomb:  20.00000 [Å]
+Ewald alpha: 0.15515387840337186
+Ewald k-vectors: 7 7 7
+
+
+component 0 (CO2) lambda:  0 occupancy:  1 (1.000000)
+    net charge:   0.00000000 [e]
+
+Amount of molecules per component:
+-------------------------------------------------------------------------------
+Component 0 (CO2)
+    molecules:      0.000000e+00 molecules  (2.876108e-01 +/- 7.498672e-03)
+    number density: 0.000000e+00 molec./A^3 (4.493918e-06 +/- 1.171667e-07)
+    density:        0.000000e+00 kg/m^3     (3.283274e-01 +/- 8.560247e-03)
+
+Average pressure tensor: 
+-------------------------------------------------------------------------------
+ 1.6902e-01 -1.1771e-04  9.2546e-05 +/- 4.6344e-03 1.1988e-04 4.3735e-04 [bar]
+-1.1771e-04  1.6868e-01  2.4791e-04 +/- 1.1988e-04 3.6523e-03 4.3878e-04 [bar]
+ 9.2546e-05  2.4791e-04  1.6920e-01 +/- 4.3735e-04 4.3878e-04 4.4861e-03 [bar]
+Ideal-gas pressure:   1.693837e-01 +/ 4.416220e-03 [bar]
+Excess pressure:     -4.136459e-04 +/ 4.958096e-04 [bar]
+Pressure:             1.689700e-01 +/ 4.184596e-03 [bar]
+
+Total potential energy/kʙ   0.000000e+00 (-1.558930e-01 +/- 2.354895e-01) [K]
+-------------------------------------------------------------------------------
+ExternalField-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Framework-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Molecule-molecule
+    Van der Waals/kʙ        0.000000e+00 (-1.194791e-01 +/- 1.876266e-01) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 (-6.689818e-03 +/- 1.107277e-03) [K]
+    Coulombic Real/kʙ       0.000000e+00 (-2.818751e-02 +/- 5.765167e-02) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 (-1.536537e-03 +/- 4.840351e-03) [K]
+    Molecule Intra/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Polarization energy/kʙ      0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+
+
+===============================================================================
+                             Simulation finished!
+===============================================================================
+
+Final state after 30000 cycles
+===============================================================================
+
+Box:      40.00000   0.00000   0.00000  Average:  40.00000   0.00000   0.00000
+           0.00000  40.00000   0.00000             0.00000  40.00000   0.00000
+           0.00000   0.00000  40.00000             0.00000   0.00000  40.00000
+Lengths:  40.00000  40.00000  40.00000  Average:  40.00000  40.00000  40.00000
+Angles:   90.00000  90.00000  90.00000  Average:  90.00000  90.00000  90.00000
+Triclinic boundary conditions
+
+Net charge:   0.00000000
+Cutoff Coulomb:  20.00000 [Å]
+Ewald alpha: 0.15515387840337186
+Ewald k-vectors: 7 7 7
+
+
+component 0 (CO2) lambda:  0 occupancy:  1 (1.000000)
+    net charge:   0.00000000 [e]
+
+Amount of molecules per component:
+-------------------------------------------------------------------------------
+Component 0 (CO2)
+    molecules:      0.000000e+00 molecules  (2.878333e-01 +/- 7.561451e-03)
+    number density: 0.000000e+00 molec./A^3 (4.497396e-06 +/- 1.181477e-07)
+    density:        0.000000e+00 kg/m^3     (3.285815e-01 +/- 8.631914e-03)
+
+Average pressure tensor: 
+-------------------------------------------------------------------------------
+ 1.6917e-01 -1.1360e-04  8.8764e-05 +/- 4.5812e-03 1.2049e-04 3.7893e-04 [bar]
+-1.1360e-04  1.6883e-01  2.3949e-04 +/- 1.2049e-04 3.7207e-03 4.4115e-04 [bar]
+ 8.8764e-05  2.3949e-04  1.6934e-01 +/- 3.7893e-04 4.4115e-04 4.5149e-03 [bar]
+Ideal-gas pressure:   1.695147e-01 +/ 4.453193e-03 [bar]
+Excess pressure:     -4.015210e-04 +/ 4.371194e-04 [bar]
+Pressure:             1.691132e-01 +/ 4.203721e-03 [bar]
+
+Total potential energy/kʙ   0.000000e+00 (-1.511678e-01 +/- 2.321402e-01) [K]
+-------------------------------------------------------------------------------
+ExternalField-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Framework-molecule
+    Van der Waals/kʙ        0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Real/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Molecule-molecule
+    Van der Waals/kʙ        0.000000e+00 (-1.155363e-01 +/- 1.869376e-01) [K]
+    Van der Waals (Tail)/kʙ 0.000000e+00 (-6.858903e-03 +/- 1.422175e-03) [K]
+    Coulombic Real/kʙ       0.000000e+00 (-2.725623e-02 +/- 5.458412e-02) [K]
+    Coulombic Fourier/kʙ    0.000000e+00 (-1.516364e-03 +/- 4.641611e-03) [K]
+    Molecule Intra/kʙ       0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+Polarization energy/kʙ      0.000000e+00 ( 0.000000e+00 +/- 0.000000e+00) [K]
+
+
+Energy statistics             |  Energy [K]   | Recomputed [K]|  Drift [K]    |
+===============================================================================
+Total potential energy/kʙ     | -1.630796e-08 |  0.000000e+00 | -1.630796e-08 |
+    external field VDW/kʙ     |  0.000000e+00 |  0.000000e+00 |  0.000000e+00 |
+    external field Real/kʙ    |  0.000000e+00 |  0.000000e+00 |  0.000000e+00 |
+    framework-molecule VDW/kʙ |  0.000000e+00 |  0.000000e+00 |  0.000000e+00 |
+    framework-molecule Real/kʙ|  0.000000e+00 |  0.000000e+00 |  0.000000e+00 |
+    molecule-molecule VDW/kʙ  | -1.879424e-13 |  0.000000e+00 | -1.879424e-13 |
+    molecule-molecule Real/kʙ | -6.416396e-12 |  0.000000e+00 | -6.416396e-12 |
+    Van der Waals (Tail)/kʙ   | -3.338230e-17 |  0.000000e+00 | -3.338230e-17 |
+    Ewald Fourier/kʙ          | -4.839099e-13 |  0.000000e+00 | -4.839099e-13 |
+    Ewald self/kʙ             | -4.375485e-12 |  0.000000e+00 | -4.375485e-12 |
+    Ewald exclusion/kʙ        | -1.629650e-08 |  0.000000e+00 | -1.629650e-08 |
+    bond/kʙ                   |  0.000000e+00 |  0.000000e+00 |  0.000000e+00 |
+    Urey-Bradley/kʙ           |  0.000000e+00 |  0.000000e+00 |  0.000000e+00 |
+    bend/kʙ                   |  0.000000e+00 |  0.000000e+00 |  0.000000e+00 |
+    inversion bend/kʙ         |  0.000000e+00 |  0.000000e+00 |  0.000000e+00 |
+    out-of-plane bend/kʙ      |  0.000000e+00 |  0.000000e+00 |  0.000000e+00 |
+    torsion/kʙ                |  0.000000e+00 |  0.000000e+00 |  0.000000e+00 |
+    improper torsion/kʙ       |  0.000000e+00 |  0.000000e+00 |  0.000000e+00 |
+    bond-bond/kʙ              |  0.000000e+00 |  0.000000e+00 |  0.000000e+00 |
+    bond-bend/kʙ              |  0.000000e+00 |  0.000000e+00 |  0.000000e+00 |
+    bond-torsion/kʙ           |  0.000000e+00 |  0.000000e+00 |  0.000000e+00 |
+    bend-bend/kʙ              |  0.000000e+00 |  0.000000e+00 |  0.000000e+00 |
+    bend-torsion/kʙ           |  0.000000e+00 |  0.000000e+00 |  0.000000e+00 |
+    intra VDW/kʙ              |  0.000000e+00 |  0.000000e+00 |  0.000000e+00 |
+    intra Coulombic/kʙ        |  0.000000e+00 |  0.000000e+00 |  0.000000e+00 |
+    polarization/kʙ           |  0.000000e+00 |  0.000000e+00 |  0.000000e+00 |
+    dU/dlambda VDW/kʙ         |  0.000000e+00 |  0.000000e+00 |  0.000000e+00 |
+    dU/dlambda Real/kʙ        |  0.000000e+00 |  0.000000e+00 |  0.000000e+00 |
+    dU/dlambda Ewald/kʙ       |  0.000000e+00 |  0.000000e+00 |  0.000000e+00 |
+-------------------------------------------------------------------------------
+
+
+Monte-Carlo moves statistics
+===============================================================================
+
+Component 0 [CO2]
+    Reinsertion (CBMC)   all:              119982
+    Reinsertion (CBMC)   total:             29811
+    Reinsertion (CBMC)   constructed:       29811
+    Reinsertion (CBMC)   accepted:          29748
+    Reinsertion (CBMC)   fraction:       0.997887
+    Reinsertion (CBMC)   max-change:     0.000000
+
+    Translation          all:              120184
+    Translation          total:             10076      10025      10025
+    Translation          constructed:       10076      10025      10025
+    Translation          accepted:          10068      10021      10020
+    Translation          fraction:       0.999206   0.999601   0.999501
+    Translation          max-change:     1.500000   1.500000   1.500000
+
+    Rotation             all:              119725
+    Rotation             total:             10016       9923      10041
+    Rotation             constructed:       10016       9923      10041
+    Rotation             accepted:          10010       9918      10025
+    Rotation             fraction:       0.999401   0.999496   0.998407
+    Rotation             max-change:     1.500000   1.500000   1.500000
+
+    Swap (CBMC)          all:              240109
+    Swap (CBMC)          total:            120105     120004          0
+    Swap (CBMC)          constructed:      120105      29974          0
+    Swap (CBMC)          accepted:          29974      29974          0
+    Swap (CBMC)          fraction:       0.249565   0.249775   0.000000
+    Swap (CBMC)          max-change:     0.000000   0.000000   0.000000
+
+
+
+Production run counting of the MC moves summed over systems and components
+===============================================================================
+
+Reinsertion (CBMC)                   119982 (19.9970 [%])
+Translation                          120184 (20.0307 [%])
+Rotation                             119725 (19.9542 [%])
+Swap (CBMC)                          240109 (40.0182 [%])
+
+Production count MC-steps:           600000 [-]
+               All summed:           600000 [-]
+               difference:                0 [-]
+
+
+Production run CPU timings of the MC moves
+===============================================================================
+
+Component 0 CO2
+
+Translation                           0.458748 [s]
+    Ewald                             0.386076 [s]
+    ExternalField-Molecule            0.000578 [s]
+    Framework-Molecule                0.000762 [s]
+    Molecule-Molecule                 0.003450 [s]
+    Overhead                          0.067882 [s]
+
+Rotation                              0.457179 [s]
+    Ewald                             0.383143 [s]
+    ExternalField-Molecule            0.000559 [s]
+    Framework-Molecule                0.000906 [s]
+    Molecule-Molecule                 0.003455 [s]
+    Overhead                          0.069115 [s]
+
+Reinsertion (CBMC)                    0.705497 [s]
+    Ewald                             0.384850 [s]
+    NonEwald                          0.258642 [s]
+    Overhead                          0.062005 [s]
+
+Swap (CBMC)                           2.452989 [s]
+    Deletion-Total                    0.508230 [s]
+    Ewald                             1.442094 [s]
+    Insertion-Total                   1.930221 [s]
+    NonEwald                          0.839286 [s]
+    Tail                              0.008473 [s]
+    Overhead                          0.163136 [s]
+
+
+
+Property sampling                     0.285650 [s]
+Energy/pressure sampling:             0.041528 [s]
+
+
+Production run CPU timings of the MC moves summed over systems and components
+===============================================================================
+
+
+Translation                           0.458748 [s]
+    Ewald                             0.386076 [s]
+    ExternalField-Molecule            0.000578 [s]
+    Framework-Molecule                0.000762 [s]
+    Molecule-Molecule                 0.003450 [s]
+    Overhead                          0.067882 [s]
+
+Rotation                              0.457179 [s]
+    Ewald                             0.383143 [s]
+    ExternalField-Molecule            0.000559 [s]
+    Framework-Molecule                0.000906 [s]
+    Molecule-Molecule                 0.003455 [s]
+    Overhead                          0.069115 [s]
+
+Reinsertion (CBMC)                    0.705497 [s]
+    Ewald                             0.384850 [s]
+    NonEwald                          0.258642 [s]
+    Overhead                          0.062005 [s]
+
+Swap (CBMC)                           2.452989 [s]
+    Deletion-Total                    0.508230 [s]
+    Ewald                             1.442094 [s]
+    Insertion-Total                   1.930221 [s]
+    NonEwald                          0.839286 [s]
+    Tail                              0.008473 [s]
+    Overhead                          0.163136 [s]
+
+Property sampling:                    0.285650 [s]
+Energy/pressure sampling:             0.041528 [s]
+
+Production simulation time:           4.526500 [s]
+                All summed:           4.401592 [s]
+                  Overhead:           0.124908 [s]
+
+
+Initalization simulation time:        1.475554 [s]
+Equilibration simulation time:        0.000000 [s]
+Production simulation time:           4.526500 [s]
+Total simulation time:                6.002053 [s]
+
+
+Energy averages and statistics:
+===============================================================================
+
+Inter-molecular energy:
+-------------------------------------------------------------------------------
+
+    Inter-molecular energy/kʙ 0-0 [CO2-CO2]:
+    ---------------------------------------------------------------------------
+        Block[  0] -1.916135e-02
+        Block[  1] -5.668551e-02
+        Block[  2] -4.609521e-01
+        Block[  3] -2.564103e-02
+        Block[  4] -1.933990e-01
+        -----------------------------------------------------------------------
+        Average  -1.511678e-01 +/-  2.321402e-01 [K]
+
+
+
+Inter-molecular energy contributions per energy type:
+-------------------------------------------------------------------------------
+
+    Van der Waals energy/kʙ 0-0 [CO2-CO2]:
+    ---------------------------------------------------------------------------
+        Block[  0] -2.079949e-02
+        Block[  1] -2.844849e-02
+        Block[  2] -3.750559e-01
+        Block[  3] -3.328837e-02
+        Block[  4] -1.200893e-01
+        -----------------------------------------------------------------------
+        Average  -1.155363e-01 +/-  1.869376e-01 [K]
+
+    VDW Tail-Correction energy/kʙ 0-0 [CO2-CO2]:
+    ---------------------------------------------------------------------------
+        Block[  0] -6.243673e-03
+        Block[  1] -6.243673e-03
+        Block[  2] -6.578699e-03
+        Block[  3] -6.335044e-03
+        Block[  4] -8.893427e-03
+        -----------------------------------------------------------------------
+        Average  -6.858903e-03 +/-  1.422175e-03 [K]
+
+    Coulomb Real energy/kʙ 0-0 [CO2-CO2]:
+    ---------------------------------------------------------------------------
+        Block[  0]  1.251792e-02
+        Block[  1] -2.074741e-02
+        Block[  2] -8.386404e-02
+        Block[  3]  1.565850e-02
+        Block[  4] -5.984611e-02
+        -----------------------------------------------------------------------
+        Average  -2.725623e-02 +/-  5.458412e-02 [K]
+
+    Coulomb Fourier energy/kʙ 0-0 [CO2-CO2]:
+    ---------------------------------------------------------------------------
+        Block[  0] -4.636099e-03
+        Block[  1] -1.245935e-03
+        Block[  2]  4.546474e-03
+        Block[  3] -1.676109e-03
+        Block[  4] -4.570152e-03
+        -----------------------------------------------------------------------
+        Average  -1.516364e-03 +/-  4.641611e-03 [K]
+
+Intra-molecular energies per energy type:
+-------------------------------------------------------------------------------
+
+
+Kinetic Energies:
+-------------------------------------------------------------------------------
+
+    Translational Kinetic energy/kʙ
+    ---------------------------------------------------------------------------
+        Block[  0]  0.000000e+00
+        Block[  1]  0.000000e+00
+        Block[  2]  0.000000e+00
+        Block[  3]  0.000000e+00
+        Block[  4]  0.000000e+00
+        -----------------------------------------------------------------------
+        Average   0.000000e+00 +/-  0.000000e+00 [K]
+
+    Rotational Kinetic energy/kʙ
+    ---------------------------------------------------------------------------
+        Block[  0]  0.000000e+00
+        Block[  1]  0.000000e+00
+        Block[  2]  0.000000e+00
+        Block[  3]  0.000000e+00
+        Block[  4]  0.000000e+00
+        -----------------------------------------------------------------------
+        Average   0.000000e+00 +/-  0.000000e+00 [K]
+
+    Nose Hoover energy/kʙ
+    ---------------------------------------------------------------------------
+        Block[  0]  0.000000e+00
+        Block[  1]  0.000000e+00
+        Block[  2]  0.000000e+00
+        Block[  3]  0.000000e+00
+        Block[  4]  0.000000e+00
+        -----------------------------------------------------------------------
+        Average   0.000000e+00 +/-  0.000000e+00 [K]
+
+Polarization energy/kʙ
+-------------------------------------------------------------------------------
+    Block[  0]  0.000000e+00
+    Block[  1]  0.000000e+00
+    Block[  2]  0.000000e+00
+    Block[  3]  0.000000e+00
+    Block[  4]  0.000000e+00
+    ---------------------------------------------------------------------------
+    Average   0.000000e+00 +/-  0.000000e+00 [K]
+
+Total energy/kʙ
+-------------------------------------------------------------------------------
+    Block[  0] -1.916135e-02
+    Block[  1] -5.668551e-02
+    Block[  2] -4.609521e-01
+    Block[  3] -2.564103e-02
+    Block[  4] -1.933990e-01
+    ---------------------------------------------------------------------------
+    Average  -1.511678e-01 +/-  2.321402e-01 [K]
+
+Pressure averages and statistics:
+===============================================================================
+
+Average pressure tensor: 
+-------------------------------------------------------------------------------
+ 1.6917e-01 -1.1360e-04  8.8764e-05 +/- 4.5812e-03 1.2049e-04 3.7893e-04 [bar]
+-1.1360e-04  1.6883e-01  2.3949e-04 +/- 1.2049e-04 3.7207e-03 4.4115e-04 [bar]
+ 8.8764e-05  2.3949e-04  1.6934e-01 +/- 3.7893e-04 4.4115e-04 4.5149e-03 [bar]
+
+    Block[  0]  1.714778e+04
+    Block[  1]  1.659811e+04
+    Block[  2]  1.739317e+04
+    Block[  3]  1.656867e+04
+    Block[  4]  1.704963e+04
+    ---------------------------------------------------------------------------
+    Ideal gas pressure   1.695147e+04 +/-  2.681774e-05 [Pa]
+                         1.695147e-01 +/-  4.453193e-03 [bar]
+
+
+    Block[  0] -9.079729e+00
+    Block[  1] -2.249257e+01
+    Block[  2] -7.601506e+01
+    Block[  3] -1.258172e+01
+    Block[  4] -8.059142e+01
+    ---------------------------------------------------------------------------
+    Excess pressure  -4.015210e+01 +/-  4.371194e+01 [Pa]
+                     -4.015210e-04 +/-  4.371194e-04 [bar]
+
+
+    Block[  0]  1.713871e+04
+    Block[  1]  1.657562e+04
+    Block[  2]  1.731716e+04
+    Block[  3]  1.655609e+04
+    Block[  4]  1.696904e+04
+    ---------------------------------------------------------------------------
+    Pressure average   1.691132e+04 +/-  4.203721e+02 [Pa]
+                       1.691132e-01 +/-  4.203721e-03 [bar]
+
+
+Enthalpy of adsorption
+===============================================================================
+
+Component 0 [CO2]
+-------------------------------------------------------------------------------
+    Block[  0] -2.747516e+02
+    Block[  1] -2.738597e+02
+    Block[  2] -2.741864e+02
+    Block[  3] -2.744303e+02
+    Block[  4] -2.743016e+02
+    ---------------------------------------------------------------------------
+    Enthalpy of adsorption: -2.743059e+02 +/-  4.058680e-01 [K]
+                            -2.280707e+00 +/-  3.374575e-03 [kJ/mol]
+    Note: need to subtract the ideal-gas energy.
+
+
+Densities
+===============================================================================
+
+Component 0 (CO2)
+    Block[  0] 0.29116666666666663
+    Block[  1] 0.2818333333333333
+    Block[  2] 0.29533333333333334
+    Block[  3] 0.2813333333333333
+    Block[  4] 0.2895
+    -----------------------------------------------------------------------
+    Density average   2.878333e-01 +/-  7.561451e-03 [molecules]
+    Density average   4.497396e-06 +/-  1.181477e-07 [molec/A^3]
+    Density average   3.285815e-01 +/-  8.631914e-03 [kg.m⁻³]
+

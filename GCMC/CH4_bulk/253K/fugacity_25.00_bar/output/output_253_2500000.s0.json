@@ -1,0 +1,488 @@
+{
+    "initialization": {
+        "components": {
+            "methane": {
+                "acentricFactor": 0.01142,
+                "bondTypes": [],
+                "cbmcStartingBead": 0,
+                "criticalPressure": 4599200.0,
+                "criticalTemperature": 190.564,
+                "diagonalizedInertiaVector": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "fugacityCoefficient": 1.0,
+                "id": 0,
+                "mass": 16.04246,
+                "molFraction": 1.0,
+                "moveProbabilities": {
+                    "Gibbs swap (CBMC)": 0.0,
+                    "Gibbs swap (CFCMC)": 0.0,
+                    "Gibbs volume": 0.0,
+                    "Hybrid MC": 0.0,
+                    "Identity change (CBMC)": 0.0,
+                    "Parallel tempering": 0.0,
+                    "Partial reinsertion (CBMC)": 0.0,
+                    "Random rotation": 0.0,
+                    "Random translation": 0.0,
+                    "Reinsertion (CBMC)": 0.25,
+                    "Rotation": 0.0,
+                    "Swap": 0.0,
+                    "Swap (CB/CFCMC)": 0.0,
+                    "Swap (CBMC)": 0.5,
+                    "Swap (CFCMC)": 0.0,
+                    "Translation": 0.25,
+                    "Volume change": 0.0,
+                    "Widom": 0.0,
+                    "Widom (CB/CFCMC)": 0.0,
+                    "Widom (CFCMC)": 0.0
+                },
+                "n_atoms": 1,
+                "n_bonds": 0,
+                "name": "methane",
+                "netCharge": 0.0,
+                "rotationalDOF": 0,
+                "swappable": true,
+                "translationalDOF": 3
+            }
+        },
+        "forceField": {
+            "Ewald": {
+                "alpha": 0.15515387840337186,
+                "kVectors": [
+                    7,
+                    7,
+                    7
+                ],
+                "precision": 1e-06
+            },
+            "interactions": [
+                {
+                    "potential": "Lennard-Jones",
+                    "shift [K]": 0.0,
+                    "tailCorrections": true,
+                    "typeA": "CH4",
+                    "typeB": "CH4",
+                    "ε/kʙ [K]": 148.0,
+                    "σ/kʙ [Å]": 3.73
+                }
+            ],
+            "pseudoAtoms": [
+                {
+                    "charge": 0.0,
+                    "mass": 16.04246,
+                    "name": "CH4",
+                    "source": "TraPPE"
+                }
+            ]
+        },
+        "hardwareInfo": {
+            "compile_date": "Jan 21 2026",
+            "compile_time": "18:12:00",
+            "compiler": "gcc 15.2.0",
+            "hostname": "lucas-B760M",
+            "os_arch": "x86_64",
+            "os_release": "6.17.0-14-generic",
+            "os_type": "Linux",
+            "os_version": "#14~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Thu Jan 15 15:52:10 UTC 2",
+            "start_date": "Fri, Mar 13",
+            "start_time": "18:17:00"
+        },
+        "initialConditions": {
+            "beta": 0.0047538467097046075,
+            "box": [
+                [
+                    40.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    2.4492935982947065e-15,
+                    40.0,
+                    0.0
+                ],
+                [
+                    2.4492935982947065e-15,
+                    2.4492935982947065e-15,
+                    40.0
+                ]
+            ],
+            "boxAngles": [
+                90.0,
+                90.0,
+                90.0
+            ],
+            "boxLengths": [
+                40.0,
+                40.0,
+                40.0
+            ],
+            "pressure": 2500000.0,
+            "temperature": 253.0
+        },
+        "reactions": null,
+        "units": {
+            "Boltzmann constant [-]": 0.8314464919307585,
+            "Coulomb potential [K]": 167101.0800066561,
+            "Energy to Kelvin [-]": 1.2027242846927857,
+            "Kelvin to energy [-]": 0.831445754215757,
+            "acceleration [m²/s]": 1e-08,
+            "charge [C/particle]": 1.60217733e-19,
+            "dielectric constant [s² C²/(kg m³)]": 1.5458657349975197e-05,
+            "diffusion [m²/s]": 1e-08,
+            "dipole moment [C.m]": 1.60217733e-29,
+            "electric field [V]": 1036427.2224473429,
+            "electric potential [V]": 0.0001036427222447343,
+            "energy [J]": 1.6605402e-23,
+            "force [N]": 1.6605402e-13,
+            "length [m]": 1e-10,
+            "mass [kg]": 1.6605402e-27,
+            "polarizability [-]": 1.54586573499752e-35,
+            "pressure [Pa]": 16605402.0,
+            "temperature": "Kelvin",
+            "time [s]": 1e-12,
+            "velocity [m/s]": 100.0
+        }
+    },
+    "output": {
+        "MCMoveStatistics": {
+            "system": {
+                "methane": {
+                    "Reinsertion (CBMC)": {
+                        "accepted": 385223.0,
+                        "all": 395461,
+                        "constructed": 395461.0,
+                        "fraction": 0.9741112271500856,
+                        "maxChange": 0.0,
+                        "total": 395461.0
+                    },
+                    "Swap (CBMC)": {
+                        "accepted": [
+                            361777.0,
+                            361784.0,
+                            0.0
+                        ],
+                        "all": 791912,
+                        "constructed": [
+                            396224.0,
+                            395688.0,
+                            0.0
+                        ],
+                        "fraction": [
+                            0.9130618034243256,
+                            0.9143163300378075,
+                            0.0
+                        ],
+                        "maxChange": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "total": [
+                            396224.0,
+                            395688.0,
+                            0.0
+                        ]
+                    },
+                    "Translation": {
+                        "accepted": [
+                            122892.0,
+                            122309.0,
+                            123002.0
+                        ],
+                        "all": 395125,
+                        "constructed": [
+                            131790.0,
+                            131370.0,
+                            131965.0
+                        ],
+                        "fraction": [
+                            0.9324834964716595,
+                            0.931026870670625,
+                            0.9320804758837571
+                        ],
+                        "maxChange": [
+                            1.5,
+                            1.5,
+                            1.5
+                        ],
+                        "total": [
+                            131790.0,
+                            131370.0,
+                            131965.0
+                        ]
+                    }
+                },
+                "system": null
+            }
+        },
+        "cpuTimings": {
+            "equilibration": 0.0,
+            "gridCreation": 0.0,
+            "initialization": 4.508188701000016,
+            "methane": {
+                "Reinsertion (CBMC)": {
+                    "Ewald": 0.0067659030000003055,
+                    "NonEwald": 4.29877332299977,
+                    "Overhead": 0.11600556000017814,
+                    "Total": 4.421544785999949
+                },
+                "Swap (CBMC)": {
+                    "Deletion-Total": 4.080908502000048,
+                    "Ewald": 0.01783114900002848,
+                    "Insertion-Total": 4.172476483000132,
+                    "NonEwald": 7.777873650000049,
+                    "Overhead": 0.3653632600001835,
+                    "Tail": 0.13214362799997567,
+                    "Total": 8.293211687000237
+                },
+                "Translation": {
+                    "Ewald": 0.007898709000010327,
+                    "ExternalField-Molecule": 0.006698384000000004,
+                    "Framework-Molecule": 0.006410324999992112,
+                    "Molecule-Molecule": 0.6778079560000076,
+                    "Overhead": 0.17377203500000715,
+                    "Total": 0.8725874090000172
+                }
+            },
+            "production": 14.276656587,
+            "summedSystemsAndComponents": {
+                "Reinsertion (CBMC)": {
+                    "Ewald": 0.0067659030000003055,
+                    "NonEwald": 4.29877332299977,
+                    "Overhead": 0.11600556000017814,
+                    "Total": 4.421544785999949
+                },
+                "Swap (CBMC)": {
+                    "Deletion-Total": 4.080908502000048,
+                    "Ewald": 0.01783114900002848,
+                    "Insertion-Total": 4.172476483000132,
+                    "NonEwald": 7.777873650000049,
+                    "Overhead": 0.3653632600001835,
+                    "Tail": 0.13214362799997567,
+                    "Total": 8.293211687000237
+                },
+                "Translation": {
+                    "Ewald": 0.007898709000010327,
+                    "ExternalField-Molecule": 0.006698384000000004,
+                    "Framework-Molecule": 0.006410324999992112,
+                    "Molecule-Molecule": 0.6778079560000076,
+                    "Overhead": 0.17377203500000715,
+                    "Total": 0.8725874090000172
+                },
+                "allSummed": 13.981188270000203,
+                "energyPressureSampling": 0.08913618699999999,
+                "overhead": 0.295468316999797,
+                "productionSimulationTime": 14.276656587,
+                "propertySampling": 0.3047082009999995
+            },
+            "system": {
+                "energyPressureSampling": 0.08913618699999999,
+                "propertySampling": 0.3047082009999995
+            },
+            "total": 18.784845287999925
+        },
+        "drift": {
+            "Ewald Fourier [K]": 0.0,
+            "Ewald exclusion [K]": 0.0,
+            "Ewald self [K]": 0.0,
+            "Total potential energy [K]": 9.390201995674608e-11,
+            "Van der Waals (Tail) [K]": 1.19642180505501e-12,
+            "bend [K]": 0.0,
+            "bendBend [K]": 0.0,
+            "bendTorsion [K]": 0.0,
+            "bond [K]": 0.0,
+            "bondBend [K]": 0.0,
+            "bondBond [K]": 0.0,
+            "bondTorsion [K]": 0.0,
+            "dU/dlambda Ewald [K]": 0.0,
+            "dU/dlambda Real [K]": 0.0,
+            "dU/dlambda VDW [K]": 0.0,
+            "external field Real [K]": 0.0,
+            "external field VDW [K]": 0.0,
+            "framework-molecule Rea [K]": 0.0,
+            "framework-molecule VDW [K]": 0.0,
+            "improperTorsion [K]": 0.0,
+            "intra Coulombic [K]": 0.0,
+            "intra VDW [K]": 0.0,
+            "inversionBend [K]": 0.0,
+            "molecule-molecule Real [K]": 0.0,
+            "molecule-molecule VDW [K]": 9.270559815169107e-11,
+            "outOfPlaneBend [K]": 0.0,
+            "polarization [K]": 0.0,
+            "torsion [K]": 0.0,
+            "ureyBradley [K]": 0.0
+        },
+        "recomputedEnergies": {
+            "Ewald Fourier [K]": 0.0,
+            "Ewald exclusion [K]": 0.0,
+            "Ewald self [K]": 0.0,
+            "Total potential energy [K]": -2171.9297856970584,
+            "Van der Waals (Tail) [K]": -53.40343444856349,
+            "bend [K]": 0.0,
+            "bendBend [K]": 0.0,
+            "bendTorsion [K]": 0.0,
+            "bond [K]": 0.0,
+            "bondBend [K]": 0.0,
+            "bondBond [K]": 0.0,
+            "bondTorsion [K]": 0.0,
+            "dU/dlambda Ewald [K]": 0.0,
+            "dU/dlambda Real [K]": 0.0,
+            "dU/dlambda VDW [K]": 0.0,
+            "external field Real [K]": 0.0,
+            "external field VDW [K]": 0.0,
+            "framework-molecule Rea [K]": 0.0,
+            "framework-molecule VDW [K]": 0.0,
+            "improperTorsion [K]": 0.0,
+            "intra Coulombic [K]": 0.0,
+            "intra VDW [K]": 0.0,
+            "inversionBend [K]": 0.0,
+            "molecule-molecule Real [K]": 0.0,
+            "molecule-molecule VDW [K]": -2118.526351248495,
+            "outOfPlaneBend [K]": 0.0,
+            "polarization [K]": 0.0,
+            "torsion [K]": 0.0,
+            "ureyBradley [K]": 0.0
+        },
+        "runningEnergies": {
+            "Ewald Fourier [K]": 0.0,
+            "Ewald exclusion [K]": 0.0,
+            "Ewald self [K]": 0.0,
+            "Total potential energy [K]": -2171.9297856969642,
+            "Van der Waals (Tail) [K]": -53.403434448562294,
+            "bend [K]": 0.0,
+            "bendBend [K]": 0.0,
+            "bendTorsion [K]": 0.0,
+            "bond [K]": 0.0,
+            "bondBend [K]": 0.0,
+            "bondBond [K]": 0.0,
+            "bondTorsion [K]": 0.0,
+            "dU/dlambda Ewald [K]": 0.0,
+            "dU/dlambda Real [K]": 0.0,
+            "dU/dlambda VDW [K]": 0.0,
+            "external field Real [K]": 0.0,
+            "external field VDW [K]": 0.0,
+            "framework-molecule Rea [K]": 0.0,
+            "framework-molecule VDW [K]": 0.0,
+            "improperTorsion [K]": 0.0,
+            "intra Coulombic [K]": 0.0,
+            "intra VDW [K]": 0.0,
+            "inversionBend [K]": 0.0,
+            "molecule-molecule Real [K]": 0.0,
+            "molecule-molecule VDW [K]": -2118.526351248402,
+            "outOfPlaneBend [K]": 0.0,
+            "polarization [K]": 0.0,
+            "torsion [K]": 0.0,
+            "ureyBradley [K]": 0.0
+        }
+    },
+    "properties": {
+        "averageEnergies": {
+            "totalEnergy": {
+                "block": [
+                    -2366.218474694354,
+                    -2327.361200784019,
+                    -2397.624223014232,
+                    -2438.4868006288975,
+                    -2365.871476407268
+                ],
+                "confidence": 51.51619181622666,
+                "mean": -2379.1124351057542
+            }
+        },
+        "averageEnthalpy": {
+            "methane": {
+                "block": [
+                    -340.2062050281938,
+                    -341.29604980332147,
+                    -343.49915031527644,
+                    -344.01546115947315,
+                    -342.31990998729077
+                ],
+                "confidence": {
+                    "[K]": 1.9399980081669073,
+                    "[kJ/mol]": 0.016130045381833626
+                },
+                "mean": {
+                    "[K]": -342.2673552587111,
+                    "[kJ/mol]": -2.845769918217464
+                },
+                "warning": "Note: Recompute value of the total enthalpy of adsorption by hand. Need to subtract the ideal-gas energy"
+            }
+        },
+        "averagePressure": {
+            "averagePressureTensor": {
+                "confidence": [
+                    [
+                        14047.63889679661,
+                        13285.387123747021,
+                        15009.011581364932
+                    ],
+                    [
+                        13285.387123747023,
+                        19816.62234539312,
+                        10797.498583213064
+                    ],
+                    [
+                        15009.011581364932,
+                        10797.498583213064,
+                        36523.76454191459
+                    ]
+                ],
+                "mean": [
+                    [
+                        2656738.3244615993,
+                        5051.086110410027,
+                        -47.08551138142039
+                    ],
+                    [
+                        5051.0861104100295,
+                        2654461.960399414,
+                        4052.3237412621884
+                    ],
+                    [
+                        -47.08551138142039,
+                        4052.3237412621884,
+                        2656428.0581234745
+                    ]
+                ]
+            },
+            "excessPressure": {
+                "block": [
+                    -212514.16618995578,
+                    -220600.8197942135,
+                    -224334.10957450446,
+                    -245302.6430235144,
+                    -212953.0570920638
+                ],
+                "confidence": 16606.6323066863,
+                "mean": -223140.9591348504
+            },
+            "idealGasPressure": {
+                "block": [
+                    2850761.6115564625,
+                    2860440.257963189,
+                    2891604.7716750684,
+                    2911635.203430338,
+                    2880643.522690007
+                ],
+                "confidence": 30209.379730704968,
+                "mean": 2879017.073463013
+            },
+            "pressure": {
+                "block": [
+                    2638247.445366507,
+                    2639839.438168976,
+                    2667270.662100564,
+                    2666332.5604068236,
+                    2667690.465597943
+                ],
+                "confidence": 19098.9690804777,
+                "mean": 2655876.1143281623
+            }
+        }
+    },
+    "seed": 1881372866,
+    "version": "3.0.21"
+}
